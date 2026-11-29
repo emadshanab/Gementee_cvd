@@ -236,6 +236,7 @@ testloket
 mx1
 mijn-preproductie
 cloudadapter-prod
+documenten
 kennisbank
 praatmee
 wachtwoord
@@ -281,7 +282,6 @@ www.afspraken
 123-nonexistant-dnsjedi-456
 mijnzorg-acc
 www.acceptatie
-documenten
 vergunningintaker-preprod
 www.werkenbij
 academie
@@ -447,6 +447,7 @@ huisstijl
 mijndesktop
 www.wildcard
 www2
+energieloket
 de
 servicedesk
 mijnoverzicht
@@ -595,7 +596,6 @@ rpl3
 activesync
 crl
 email.mail.denkmee
-energieloket
 acc.meldingen
 api.acc.meldingen
 bi
@@ -1378,8 +1378,10 @@ swt
 testbelastingen
 atlas-acc
 webapps
+aalsmeerpas
 email.mail.participatie
 mail.participatie
+test.data
 aalten-checker-preprod
 aalten-checker
 dmz-websrv

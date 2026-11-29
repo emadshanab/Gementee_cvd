@@ -1,11 +1,15 @@
 aalsmeer.nl
+aalsmeerpas.aalsmeer.nl
 acceptatie.aalsmeer.nl
 autodiscover.aalsmeer.nl
+betalen.aalsmeer.nl
 data.aalsmeer.nl
 denkmee.aalsmeer.nl
+documenten.aalsmeer.nl
 edienstenburgerzaken.aalsmeer.nl
 edienstenburgerzaken.test.aalsmeer.nl
 email.mail.participatie.aalsmeer.nl
+energieloket.aalsmeer.nl
 loket.aalsmeer.nl
 loket.acceptatie.aalsmeer.nl
 loket.test.aalsmeer.nl
@@ -16,5 +20,7 @@ mijnzorg.aalsmeer.nl
 participatie.aalsmeer.nl
 socialekaart.aalsmeer.nl
 test.aalsmeer.nl
+test.data.aalsmeer.nl
+waarmerk.aalsmeer.nl
 www.aalsmeer.nl
 www.acceptatie.aalsmeer.nl
