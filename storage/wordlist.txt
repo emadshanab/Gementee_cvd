@@ -112,10 +112,10 @@ openzaak
 zac
 kaarten
 mijnzorg
+e
 api.betalen
 cloudadapter
 klantcontact
-e
 portaal
 parkeren-test
 digikoppeling.test
@@ -168,6 +168,7 @@ inloggen
 contentbeheer
 zaaksysteem
 begroting
+formulieren-test
 izaaksuite
 veiligdelen
 snelbaliepp
@@ -180,7 +181,6 @@ cryptshare
 test-cmsintranet
 socialekaart
 bis
-formulieren-test
 vdi
 auth
 woo

@@ -2916,6 +2916,7 @@ bergen-nh.nl
 bergen.nl
 bergendal.nl
 bergenopzoom.nl
+berichten.aalten.nl
 berichten.alphen-chaam.nl
 berichten.assen.nl
 berichten.baarle-nassau.nl
@@ -5070,6 +5071,7 @@ e-notas-test.hofvantwente.nl
 e-notas.hofvantwente.nl
 e-tstsys.dordrecht.nl
 e-vita.ggd.rotterdam.nl
+e.aalten.nl
 e.achtkarspelen.nl
 e.almelo.nl
 e.arnhem.nl
@@ -6146,6 +6148,7 @@ formulieren-g4-acc.utrecht.nl
 formulieren-g4.utrecht.nl
 formulieren-intern.hoorn.nl
 formulieren-preproductie.vlaardingen.nl
+formulieren-test.aalten.nl
 formulieren-test.almelo.nl
 formulieren-test.bronckhorst.nl
 formulieren-test.culemborg.nl
@@ -6157,6 +6160,7 @@ formulieren-test.westbetuwe.nl
 formulieren-test.westerkwartier.nl
 formulieren-test.westervoort.nl
 formulieren-test.zevenaar.nl
+formulieren.aalten.nl
 formulieren.acc.amsterdam.nl
 formulieren.acceptatie.midden-groningen.nl
 formulieren.almelo.nl
