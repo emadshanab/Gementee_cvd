@@ -6273,7 +6273,6 @@ fsp.ede.nl
 ft.gouda.nl
 ftp-server.ovh.gemeentebeek.nl
 ftp-test.tilburg.nl
-ftp.achtkarspelen.nl
 ftp.bodegraven-reeuwijk.nl
 ftp.castricum.nl
 ftp.gemeentebeek.nl
@@ -8726,6 +8725,7 @@ logilinkGBA.emmen.nl
 logilinkgba.emmen.nl
 login-acc.roosendaal.nl
 login-accept.maximaaljezelf.groningen.nl
+login-iparticipatie.achtkarspelen.nl
 login-iparticipatie.gennep.nl
 login-iparticipatie.t-diel.nl
 login-pre.mookenmiddelaar.nl
@@ -8949,7 +8949,6 @@ magazines.gooisemeren.nl
 magazines.horstaandemaas.nl
 magazines.rotterdam.nl
 mail.aalten.nl
-mail.achtkarspelen.nl
 mail.almelo.nl
 mail.amersfoort.nl
 mail.apeldoorn.nl

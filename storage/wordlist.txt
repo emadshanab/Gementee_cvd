@@ -149,7 +149,6 @@ qr
 dtestmidoffice
 cmsintranet
 en
-ftp
 simform
 verkiezingen
 mijninkomen
@@ -163,6 +162,7 @@ preprod-mijn
 preprod-mijninkomen
 www.doemee
 micollab
+ftp
 mdm
 inloggen
 contentbeheer
@@ -573,6 +573,7 @@ awtunnel
 service
 prefill
 loket.test
+login-iparticipatie
 www.praatmee
 edienstenaanvragensd-acceptatie
 edienstenaanvragensd
@@ -1099,7 +1100,6 @@ securetest
 subsidies-acceptatie
 zorgned
 _citrixreceiver._tcp
-login-iparticipatie
 login-test-ipa
 belastingen-test
 test-meedoen
