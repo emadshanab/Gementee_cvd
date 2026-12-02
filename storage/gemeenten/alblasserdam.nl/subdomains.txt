@@ -1,6 +1,9 @@
+acceptatie.alblasserdam.nl
 alblasserdam.nl
 autodiscover.alblasserdam.nl
 college.alblasserdam.nl
+connect.acceptatie.alblasserdam.nl
+connect.alblasserdam.nl
 edienstenburgerzaken-test.alblasserdam.nl
 edienstenburgerzaken.alblasserdam.nl
 gisib-test.alblasserdam.nl

@@ -73,12 +73,12 @@ kaart
 doemee
 podiumd-logs
 cloudadapter-test
+connect
 digikoppeling-test
 login
 preprodbroker
 flowmailer-tracking
 hybrid
-connect
 beeldbank
 acc-abc
 acc-notificaties
@@ -117,6 +117,7 @@ api.betalen
 cloudadapter
 klantcontact
 portaal
+connect.acceptatie
 parkeren-test
 digikoppeling.test
 apps
@@ -128,7 +129,6 @@ belastingloket
 samen
 pki
 dtestloket
-connect.acceptatie
 subsidies
 duurzaam
 siam

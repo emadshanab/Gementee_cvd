@@ -354,12 +354,14 @@ http://cmsjip.vijfheerenlanden.nl
 http://cmsoo.enschede.nl
 http://cmssocialintranet.middendelfland.nl
 http://collecties.dantumadiel.frl
+http://connect.acceptatie.alblasserdam.nl
 http://connect.acceptatie.dordrecht.nl
 http://connect.acceptatie.goirle.nl
 http://connect.acceptatie.hardinxveld-giessendam.nl
 http://connect.acceptatie.papendrecht.nl
 http://connect.acceptatie.sliedrecht.nl
 http://connect.acceptatie.zwijndrecht.nl
+http://connect.alblasserdam.nl
 http://connect.papendrecht.nl
 http://connect.sliedrecht.nl
 http://connect.zwijndrecht.nl
@@ -7198,7 +7200,6 @@ https://powerbrowser-esb.gorinchem.nl
 https://powerbrowsertest-esb.gorinchem.nl
 https://powerbrowsertest.gorinchem.nl
 https://praathuis.edam-volendam.nl
-https://praatmee.alblasserdam.nl
 https://praatmee.borsele.nl
 https://praatmee.boxtel.nl
 https://praatmee.goeree-overflakkee.nl
@@ -9593,7 +9594,6 @@ https://www.portal.olst-wijhe.nl
 https://www.portal.winterswijk.nl
 https://www.positionering.denhaag.nl
 https://www.positioneringshuis.denhaag.nl
-https://www.praatmee.alblasserdam.nl
 https://www.prefill.test.westerwolde.nl
 https://www.prefill.westerwolde.nl
 https://www.preprod-belasting-loket.winterswijk.nl
