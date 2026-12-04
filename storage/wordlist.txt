@@ -12,8 +12,8 @@ simsite
 mail
 digikoppeling
 preproductie
-simcms
 acceptatie
+simcms
 afspraken
 secure
 felix
@@ -65,9 +65,9 @@ remote
 dmidoffice
 cmsoo
 loket.acceptatie
+denkmee
 osb
 acc-podiumd-logs
-denkmee
 omgevingsvisie
 kaart
 doemee
