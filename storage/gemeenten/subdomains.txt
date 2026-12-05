@@ -185,7 +185,6 @@ a-p-ddi-0010.leeuwarden.nl
 a-planonmca.leeuwarden.nl
 a-surveys3.ggd.amsterdam.nl
 a.wonenportaal.amsterdam.nl
-a2b-rtr.alkmaar.nl
 a6783pdh54s5u4jjdknp4v1gl9n4qpqj.westvoorne.nl
 a9qpt6r2mjuu1po8eek5pi485jng71lf.westvoorne.nl
 aaa.goirle.nl
@@ -1560,13 +1559,10 @@ alg-zgw.test.denhaag.nl
 algemenediensten.sudwestfryslan.nl
 algoritmeregister.amsterdam.nl
 algoritmeregister.rotterdam.nl
-alkbip.alkmaar.nl
-alkbip01.alkmaar.nl
-alkbip02.alkmaar.nl
 alkgeo01.authenticatie.alkmaar.nl
 alkkpv01.authenticatie.alkmaar.nl
 alkmaar.nl
-alkmaarsport-techniek.alkmaar.nl
+alkmaarskanaal.alkmaar.nl
 alksrx01.alkmaar.nl
 alktkpv01.authenticatie.alkmaar.nl
 allegro-acc.rotterdam.nl
@@ -1673,7 +1669,6 @@ aovpn.amersfoort.nl
 aovpn.bergen.nl
 aovpn.gulpen-wittem.nl
 aovpn.leiden.nl
-ap01.alkmaar.nl
 apeldoorn.nl
 apex.almere.nl
 apex.heerlen.nl
@@ -2010,7 +2005,6 @@ ares.denhaag.nl
 armoedepact.westerkwartier.nl
 arnhem.nl
 arrangementen.landvancuijk.nl
-artiance.alkmaar.nl
 as.valkenburg.nl
 asd.purmerend.nl
 asde.ede.nl
@@ -2103,6 +2097,7 @@ auth7.denhaag.nl
 authenticatie-accp.nijmegen.nl
 authenticatie-preprod.tilburg.nl
 authenticatie.a.wonenportaal.amsterdam.nl
+authenticatie.alkmaar.nl
 authenticatie.gemeenteberkelland.nl
 authenticatie.nijmegen.nl
 authenticatie.tilburg.nl
@@ -2419,9 +2414,6 @@ automator.twenterand.nl
 automator2.twenterand.nl
 autorisatie-bagprod.peelenmaas.nl
 autorisatie-bagtest.peelenmaas.nl
-autorisatie.alkmaar.nl
-autorisatie01.alkmaar.nl
-autorisatie02.alkmaar.nl
 autorisatiebeheer-test.brunssum.nl
 autorisatiebeheer-test.heerlen.nl
 autorisatiebeheer-test.landgraaf.nl
@@ -2433,7 +2425,6 @@ autorisatiebeheer.simpelveld.nl
 autorisatiebeheer.voerendaal.nl
 autorisatiebeheere.voerendaal.nl
 autorisatiebeheertest.simpelveld.nl
-av.alkmaar.nl
 av.zwartewaterland.nl
 avedge.zwolle.nl
 avproxy.vga.amsterdam.nl
@@ -2620,11 +2611,13 @@ beekmksprd.ovh.gemeentebeek.nl
 beekoracleemrep.ovh.gemeentebeek.nl
 beekplaza.gemeentebeek.nl
 beeksapcontent.ovh.gemeentebeek.nl
+beeldbank-bo.alkmaar.nl
 beeldbank-bo.baarn.nl
 beeldbank-bo.goirle.nl
 beeldbank-bo.leeuwarden.nl
 beeldbank-bo.rotterdam.nl
 beeldbank-bo.zaanstad.nl
+beeldbank.alkmaar.nl
 beeldbank.amstelveen.nl
 beeldbank.baarn.nl
 beeldbank.breda.nl
@@ -3449,7 +3442,6 @@ c2c.gemeente.groningen.nl
 cag.gemeentemaasgouw.nl
 cairo.rotterdam.nl
 camera-mkr.heerlen.nl
-camera-sport.alkmaar.nl
 camera.sudwestfryslan.nl
 camerabuitendienst.voerendaal.nl
 camerabuitendiensta.voerendaal.nl
@@ -5007,6 +4999,7 @@ durp.drechterland.nl
 durplandelijkevoorziening.deventer.nl
 dusk-acc-openwave.beverwijk.nl
 dusk-openwave.beverwijk.nl
+duurzaam.alkmaar.nl
 duurzaam.alphenaandenrijn.nl
 duurzaam.assen.nl
 duurzaam.barneveld.nl
@@ -5490,7 +5483,6 @@ egemeente.urk.nl
 egemeente.westvoorne.nl
 eglo.rotterdam.nl
 egouwr2-acc.hoorn.nl
-egress-repro.alkmaar.nl
 ehv-lpi-ap-15.lopik.nl
 ehvsubsidie.eindhoven.nl
 ehvsubsidie.test.eindhoven.nl
@@ -5811,6 +5803,7 @@ exo-smtp.rotterdam.nl
 exo.rijssen-holten.nl
 exoconnect.denhaag.nl
 extern.borger-odoorn.nl
+extern.digimedia.alkmaar.nl
 extern.emmen.nl
 extern.gemeentemaashorst.nl
 extern.huizen.nl
@@ -6297,7 +6290,6 @@ ftps.utrecht.nl
 ftptest.utrecht.nl
 ftrust.veere.nl
 funderingsloket.rotterdam.nl
-fw-rtr.alkmaar.nl
 fw.maassluis.nl
 fw.s-hertogenbosch.nl
 fy.opsterland.nl
@@ -6311,7 +6303,6 @@ g72m4dpu167qg6hft8lns9h0qev1mqsd.westvoorne.nl
 g9ut7mjm1v836p6u2qe9tkqni9lv1t9b.zandvoort.nl
 game.groningen.nl
 gassel.landvancuijk.nl
-gast-rtr.alkmaar.nl
 gast.schouwen-duiveland.nl
 gasten.beekdaelen.nl
 gasten.brunssum.nl
@@ -6342,7 +6333,6 @@ gbaservices.zuidplas.nl
 gbav.emmen.nl
 gbav1.amersfoort.nl
 gbavt.emmen.nl
-gbcultuur.alkmaar.nl
 gbi.apeldoorn.nl
 gbi.gemeentemaashorst.nl
 gbi.sudwestfryslan.nl
@@ -6356,8 +6346,6 @@ gbionlinetest.velsen.nl
 gbiweb.steenwijkerland.nl
 gbos.helmond.nl
 gbs.purmerend.nl
-gbsserver.alkmaar.nl
-gbstadswerk.alkmaar.nl
 gd.utrecht.nl
 gdhflx.denhaag.nl
 gdintaker.diemen.nl
@@ -8613,7 +8601,6 @@ lavueltaholanda.breda.nl
 lb-servers.laarbeek.nl
 lc597ife82c64lccrshfgsb6uldt2tsq.winterswijk.nl
 ld-01.hellevoetsluis.nl
-ldap.alkmaar.nl
 ldap.gemeentehulst.nl
 ldlmks01.leudal.nl
 ledeacker.landvancuijk.nl
@@ -9229,7 +9216,6 @@ meedoen.schagen.nl
 meedoen.venray.nl
 meedoen.waalwijk.nl
 meedoenregeling.dongen.nl
-meent.alkmaar.nl
 meerssen.nl
 meet.assen.nl
 meet.ede.nl
@@ -9450,7 +9436,6 @@ mijn-test.westerkwartier.nl
 mijn.aalten.nl
 mijn.accp.nijmegen.nl
 mijn.albrandswaard.nl
-mijn.alkmaar.nl
 mijn.almelo.nl
 mijn.almere.nl
 mijn.amersfoort.nl
@@ -10080,7 +10065,6 @@ nedplan.montferland.info
 nedwion.westvoorne.nl
 neptunus.gemeentesluis.nl
 nerdio.meierijstad.nl
-netbox.alkmaar.nl
 netwerk.boxtel.nl
 netwerk.rhenen.nl
 netwerkstad.almelo.nl
@@ -10134,6 +10118,7 @@ nieuwsbrief.enschede.nl
 nieuwsbrief.goeree-overflakkee.nl
 nieuwsbrief.losser.nl
 nieuwsbrief.stichtsevecht.nl
+nieuwsbrieven.digimedia.alkmaar.nl
 nieuwsbrieven.gorinchem.nl
 nieuwsbrieven.hengelo.nl
 nieuwsbrieven.utrecht.nl
@@ -10206,7 +10191,6 @@ notificaties.vught.nl
 notificaties.westbetuwe.nl
 notificaties.zwolle.nl
 notubiz-recorder.voerendaal.nl
-notubiz.alkmaar.nl
 notubiz.gulpen-wittem.nl
 nova.rotterdam.nl
 nqb2po1utv1e6f6lotj4cv2rl4o9flce.westvoorne.nl
@@ -10217,8 +10201,6 @@ ns.apeldoorn.nl
 ns.delft.nl
 ns.gilzerijen.nl
 ns.vlaardingen.nl
-ns01.alkmaar.nl
-ns02.alkmaar.nl
 ns1.arnhem.nl
 ns1.delft.nl
 ns1.denhaag.nl
@@ -10242,8 +10224,6 @@ nswclodroptest.nissewaard.nl
 nswdmz001.nissewaard.nl
 nswropubliceer.nissewaard.nl
 nswweb011.nissewaard.nl
-nsx01.alkmaar.nl
-nsx02.alkmaar.nl
 nta7516.gemeentebest.nl
 ntp1.s-hertogenbosch.nl
 ntp2.s-hertogenbosch.nl
@@ -10724,7 +10704,6 @@ opennotificaties-zgw.acc.denhaag.nl
 opennotificaties-zgw.denhaag.nl
 opennotificaties-zgw.test.denhaag.nl
 openpdc.albrandswaard.nl
-openpdc.alkmaar.nl
 openpdc.arnhem.nl
 openpdc.barendrecht.nl
 openpdc.defryskemarren.nl
@@ -11239,8 +11218,6 @@ piwik.zaanstad.nl
 piwik.zevenaar.nl
 piwik.zwolle.nl
 piwikacc.breda.nl
-pix-ia-sth.alkmaar.nl
-pix-ia-stk.alkmaar.nl
 pki-a.utrecht.nl
 pki-nonprod.rotterdam.nl
 pki-test.vijfheerenlanden.nl
@@ -11944,6 +11921,7 @@ programmarekening2016.financien.purmerend.nl
 programmarekening2017.financien.purmerend.nl
 programmarekening2018.financien.purmerend.nl
 programmavan.bergendal.nl
+projecten.alkmaar.nl
 projecten.denhaag.nl
 projecten.lansingerland.nl
 projecten.nederbetuwe.nl
@@ -12399,7 +12377,6 @@ rproxy4.vlaardingen.nl
 rq763pvmsa24en6kgtl07ul8kej1m622.westmaasenwaal.nl
 rs010.rotterdam.nl
 rspw.rotterdam.nl
-rtr-fw.alkmaar.nl
 rucphen.nl
 ruimtelijkeplannen.achtkarspelen.nl
 ruimtelijkeplannen.almelo.nl
@@ -13374,7 +13351,6 @@ sportsupport.almere.nl
 sportverhuur.amsterdam.nl
 sportverhuur.emmen.nl
 spotler.mailing.landvancuijk.nl
-spyke-stw.alkmaar.nl
 spzvpn.scherpenzeel.nl
 sql-hglmijnhengelo.hengelo.nl
 squit2020.acceptatie.drechterland.nl
@@ -13547,9 +13523,7 @@ stemvan.oldenzaal.nl
 stemvan.opsterland.nl
 stemvan.wageningen.nl
 stevensbeek.landvancuijk.nl
-sthbcp02.alkmaar.nl
 stichtsevecht.nl
-stkbcp01.alkmaar.nl
 stoepvrij.groningen.nl
 stolpersteine.groningen.nl
 storage.hillegom.nl
@@ -13762,7 +13736,6 @@ svrxentialprd.twenterand.nl
 svs-acc.almere.nl
 svs.almere.nl
 svtobmks01.gem.overbetuwe.nl
-sw01.alkmaar.nl
 swa1158ot.iamacc.denhaag.nl
 swt.zaanstad.nl
 swt.zwolle.nl
@@ -14825,7 +14798,6 @@ vow.rotterdam.nl
 vp.denhaag.nl
 vpn-extern.gooisemeren.nl
 vpn-sso.hofvantwente.nl
-vpn.alkmaar.nl
 vpn.almelo.nl
 vpn.almere.nl
 vpn.bergen-nh.nl
@@ -14888,6 +14860,7 @@ vrm.acc.amsterdam.nl
 vrm.amsterdam.nl
 vrm.tst.amsterdam.nl
 vroegsignalering.sudwestfryslan.nl
+vroonermeer-noord.alkmaar.nl
 vrr.rotterdam.nl
 vrs.gemeente-oldambt.nl
 vs04hulst.gemeentehulst.nl
@@ -15358,7 +15331,6 @@ werkomgeving.rotterdam.nl
 werkpakt.enschede.nl
 werkplein.venlo.nl
 werkplek-test.rheden.nl
-werkplek.alkmaar.nl
 werkplek.almere.nl
 werkplek.amersfoort.nl
 werkplek.arnhem.nl
@@ -15448,7 +15420,6 @@ whitelabel.nijmegen.nl
 widocmksp001.assen.nl
 wie.meppel.nl
 wierden.nl
-wifi-sport.alkmaar.nl
 wifi.bergenopzoom.nl
 wifi.gemeentemaashorst.nl
 wifi.heusden.nl
@@ -15498,6 +15469,7 @@ wijzer.opmeer.nl
 wijzer.test.coevorden.nl
 wilbertoord.landvancuijk.nl
 wildcard.acceptatie.voorst.nl
+wildcard.digimedia.alkmaar.nl
 wildcard.doemee.heemstede.nl
 wildcard.evenementen.nijmegen.nl
 wildcard.financielestukken.ouder-amstel.nl
@@ -16854,6 +16826,7 @@ www.vpn.peelenmaas.nl
 www.vraagbaak.doesburg.nl
 www.vragenmachine.landvancuijk.nl
 www.vroegsignalering.sudwestfryslan.nl
+www.vroonermeer-noord.alkmaar.nl
 www.vught.nl
 www.vvv.deventer.nl
 www.waadhoeke.nl
@@ -17074,7 +17047,6 @@ zaakloket.vlieland.nl
 zaaksysteem-acc.meppel.nl
 zaaksysteem-acc.voorschoten.nl
 zaaksysteem-acc.wassenaar.nl
-zaaksysteem-accept.alkmaar.nl
 zaaksysteem-accept.baarn.nl
 zaaksysteem-accept.beuningen.nl
 zaaksysteem-accept.debilt.nl

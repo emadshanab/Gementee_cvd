@@ -717,6 +717,7 @@ http://wij.bergen-nh.nl
 http://wij.deventer.nl
 http://wijkaanpak.deventer.nl
 http://wijkbudgetwaldeck.denhaag.nl
+http://wildcard.digimedia.alkmaar.nl
 http://winkelen.deventer.nl
 http://wmoservice.buren.nl
 http://www.aalten.nl
@@ -766,6 +767,7 @@ http://www.test-digikoppeling.westvoorne.nl
 http://www.toerisme.groningen.nl
 http://www.trefnet.hellevoetsluis.nl
 http://www.vlissingen.nl
+http://www.vroonermeer-noord.alkmaar.nl
 http://www.waarmerk.westvoorne.nl
 http://www.wassenaar.nl
 http://www.webmail.hellevoetsluis.nl
@@ -1721,6 +1723,7 @@ https://alg-zgw.denhaag.nl
 https://alg-zgw.test.denhaag.nl
 https://algoritmeregister.rotterdam.nl
 https://alkmaar.nl
+https://alkmaarskanaal.alkmaar.nl
 https://allegro-acc.rotterdam.nl
 https://alleideeen.warmrijsenhout.haarlemmermeer.nl
 https://alleplannen.centrumbegroot.alphenaandenrijn.nl
@@ -2191,11 +2194,13 @@ https://bedrijvengids.landvancuijk.nl
 https://bedrijvenregister.gemeentewestland.nl
 https://beekdaelen.nl
 https://beekenoord.westervoort.nl
+https://beeldbank-bo.alkmaar.nl
 https://beeldbank-bo.baarn.nl
 https://beeldbank-bo.goirle.nl
 https://beeldbank-bo.leeuwarden.nl
 https://beeldbank-bo.rotterdam.nl
 https://beeldbank-bo.zaanstad.nl
+https://beeldbank.alkmaar.nl
 https://beeldbank.amstelveen.nl
 https://beeldbank.baarn.nl
 https://beeldbank.breda.nl
@@ -3339,6 +3344,7 @@ https://duoloket.westerwolde.nl
 https://dup.rnd.amsterdam.nl
 https://dusk-acc-openwave.beverwijk.nl
 https://dusk-openwave.beverwijk.nl
+https://duurzaam.alkmaar.nl
 https://duurzaam.alphenaandenrijn.nl
 https://duurzaam.barneveld.nl
 https://duurzaam.beesel.nl
@@ -3983,6 +3989,7 @@ https://evenementenvergunning.rotterdam.nl
 https://ews.lopik.nl
 https://exchange.defryskemarren.nl
 https://exchangehybrid.tilburg.nl
+https://extern.digimedia.alkmaar.nl
 https://extern.pijnacker-nootdorp.nl
 https://extra.katwijk.nl
 https://extranet.eemsdelta.nl
@@ -5925,7 +5932,6 @@ https://mijn-test.westerkwartier.nl
 https://mijn.aalten.nl
 https://mijn.accp.nijmegen.nl
 https://mijn.albrandswaard.nl
-https://mijn.alkmaar.nl
 https://mijn.almelo.nl
 https://mijn.amersfoort.nl
 https://mijn.assen.nl
@@ -6345,7 +6351,6 @@ https://nedbrwacc.apeldoorn.nl
 https://nederbetuwe.nl
 https://nederweert.nl
 https://neptunus.gemeentesluis.nl
-https://netbox.alkmaar.nl
 https://neuron-test.gorinchem.nl
 https://neuron.gorinchem.nl
 https://nextcloud.apeldoorn.nl
@@ -6370,6 +6375,7 @@ https://nieuwsbrief.enschede.nl
 https://nieuwsbrief.goeree-overflakkee.nl
 https://nieuwsbrief.losser.nl
 https://nieuwsbrief.stichtsevecht.nl
+https://nieuwsbrieven.digimedia.alkmaar.nl
 https://nieuwsbrieven.hengelo.nl
 https://nieuwsbrieven.utrecht.nl
 https://nieuwsbrieven.zwolle.nl
@@ -6774,7 +6780,6 @@ https://openklant.zwolle.nl
 https://opennotificaties-zgw.denhaag.nl
 https://opennotificaties-zgw.test.denhaag.nl
 https://openpdc.albrandswaard.nl
-https://openpdc.alkmaar.nl
 https://openpdc.arnhem.nl
 https://openpdc.barendrecht.nl
 https://openpdc.defryskemarren.nl
@@ -7420,6 +7425,7 @@ https://programmarekening2016.financien.purmerend.nl
 https://programmarekening2017.financien.purmerend.nl
 https://programmarekening2018.financien.purmerend.nl
 https://programmavan.bergendal.nl
+https://projecten.alkmaar.nl
 https://projecten.lansingerland.nl
 https://projecten.nederbetuwe.nl
 https://projecten.zaanstad.nl
@@ -9841,7 +9847,6 @@ https://zaakloket.vlieland.nl
 https://zaaksysteem-acc.meppel.nl
 https://zaaksysteem-acc.voorschoten.nl
 https://zaaksysteem-acc.wassenaar.nl
-https://zaaksysteem-accept.alkmaar.nl
 https://zaaksysteem-accept.baarn.nl
 https://zaaksysteem-accept.beuningen.nl
 https://zaaksysteem-accept.debilt.nl
