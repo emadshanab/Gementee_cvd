@@ -1038,6 +1038,7 @@ acceptatie.aaenhunze.nl
 acceptatie.aalsmeer.nl
 acceptatie.alblasserdam.nl
 acceptatie.albrandswaard.nl
+acceptatie.almelo.nl
 acceptatie.alphen-chaam.nl
 acceptatie.amstelveen.nl
 acceptatie.asten.nl
@@ -9924,7 +9925,6 @@ mpivoorjaar.haarlemmermeer.nl
 mq1h1ojto6o9ia3rcsdb5jprtltiiro4.westmaasenwaal.nl
 mq4plu3ocvt8ujphbbvnrr6v279dnn81.westvoorne.nl
 msbiserver.hoorn.nl
-msm.almelo.nl
 msoid.alphenaandenrijn.nl
 msoid.arnhem.nl
 msoid.nieuwkoop.nl
@@ -12713,7 +12713,6 @@ servicebus.capelleaandenijssel.nl
 servicebus.gemeentewesterveld.nl
 servicebus.kampen.nl
 servicedesk-t.hethogeland.nl
-servicedesk.almelo.nl
 servicedesk.hethogeland.nl
 servicedesk.leeuwarden.nl
 servicedesk.montferland.info
@@ -14913,6 +14912,7 @@ waarderingsprijs.emmen.nl
 waardwijzer.krimpenerwaard.nl
 waarmerk.aalsmeer.nl
 waarmerk.albrandswaard.nl
+waarmerk.almelo.nl
 waarmerk.alphen-chaam.nl
 waarmerk.assen.nl
 waarmerk.baarle-nassau.nl

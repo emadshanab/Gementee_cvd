@@ -4878,7 +4878,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.almelo.nl
 https://ibzpink.alphen-chaam.nl
 https://ibzpink.amersfoort.nl
 https://ibzpink.apeldoorn.nl
@@ -6285,7 +6284,6 @@ https://mpinajaar.haarlemmermeer.nl
 https://mpivoorjaar.haarlemmermeer.nl
 https://mq4plu3ocvt8ujphbbvnrr6v279dnn81.westvoorne.nl
 https://msbiserver.hoorn.nl
-https://msm.almelo.nl
 https://msoid.alphenaandenrijn.nl
 https://msoid.arnhem.nl
 https://msoid.nieuwkoop.nl
@@ -6963,6 +6961,7 @@ https://parkeren-siam.dijkenwaard.nl
 https://parkeren-siam.gemeentehulst.nl
 https://parkeren-siam.valkenswaard.nl
 https://parkeren-siam.zwijndrecht.nl
+https://parkeren-test.almelo.nl
 https://parkeren-test.culemborg.nl
 https://parkeren-test.dijkenwaard.nl
 https://parkeren-test.haarlemmermeer.nl
@@ -7790,7 +7789,6 @@ https://serverruimte.dinkelland.nl
 https://service03.eijsden-margraten.nl
 https://servicebus-t.kampen.nl
 https://servicedesk-t.hethogeland.nl
-https://servicedesk.almelo.nl
 https://servicedesk.hethogeland.nl
 https://servicedesk.montferland.info
 https://services-test.nijmegen.nl
@@ -8516,7 +8514,6 @@ https://testmijn.lochem.nl
 https://testmijngemeente.waddinxveen.nl
 https://testmijnzaken.derondevenen.nl
 https://testmijnzaken.schagen.nl
-https://testportaal.almelo.nl
 https://testsiam.ameland.nl
 https://testsiam.schiermonnikoog.nl
 https://testsiam.terschelling.nl

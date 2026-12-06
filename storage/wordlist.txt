@@ -451,7 +451,6 @@ www.wildcard
 www2
 energieloket
 de
-servicedesk
 mijnoverzicht
 test-zaakloket
 zaakloket
@@ -770,6 +769,7 @@ bzg1-acc
 key2datadistributie
 vacatures
 monitoring
+servicedesk
 coda
 wozportaal
 cars
@@ -1416,7 +1416,6 @@ mhp
 mht
 micstz
 mijninkomen-test
-msm
 netwerkstad
 objectenregistratie-api
 objectenregistratie

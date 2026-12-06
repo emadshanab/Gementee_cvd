@@ -12,7 +12,6 @@ https://flowmailer-tracking.almelo.nl
 https://formulieren-test.almelo.nl
 https://formulieren.almelo.nl
 https://iburgerzaken.almelo.nl
-https://ibzpink.almelo.nl
 https://kunstwerk.almelo.nl
 https://meldingen.acc.almelo.nl
 https://meldingen.almelo.nl
@@ -20,10 +19,9 @@ https://mijn-test.almelo.nl
 https://mijn.almelo.nl
 https://mijninkomen-test.almelo.nl
 https://mijninkomen.almelo.nl
-https://msm.almelo.nl
 https://omgevingsvisie.almelo.nl
+https://parkeren-test.almelo.nl
 https://parkeren.almelo.nl
-https://servicedesk.almelo.nl
 https://smoelennet.almelo.nl
 https://socialekaart.almelo.nl
 https://start.almelo.nl
@@ -32,7 +30,6 @@ https://subsidies-backend.acceptatie.almelo.nl
 https://subsidies-backend.almelo.nl
 https://subsidies.acceptatie.almelo.nl
 https://subsidies.almelo.nl
-https://testportaal.almelo.nl
 https://veiligmailen.almelo.nl
 https://workspace365.almelo.nl
 https://www.almelo.nl
