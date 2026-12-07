@@ -27,8 +27,8 @@ betalen
 eloket
 meldingen
 dkd
-werkplek
 acc
+werkplek
 broker
 api.meldingen
 portal
@@ -36,9 +36,9 @@ afspraak
 raad
 geo
 parkeren
-vpn
 iparticipatie
 test-ipa
+vpn
 werkenbij
 belastingen
 meldingen-acc
@@ -202,7 +202,6 @@ geodata
 subsidies-backend
 veiligmailen
 belastingbalie-test
-maps
 api.openstad
 mailing
 gis
@@ -229,6 +228,7 @@ mijnsociaalplein
 preprod-mijnsociaalplein
 intranet-acc
 www.gemeenteraad
+maps
 ro
 inproces.acceptatie
 vth
@@ -330,6 +330,7 @@ beeldbank-bo
 makelaar
 belastingen-acc
 evenementen
+geoserver
 api
 belastingbalie.acc
 mijngeldzaken
@@ -396,7 +397,6 @@ test-objecttypen
 test-podiumd-logs
 plannen
 bestemmingsplannen
-geoserver
 nhr
 djuma
 mijnsociaalportaal
@@ -586,8 +586,8 @@ brandweer
 mijn-test
 3d
 english
+link.pr
 planon
-secure-test
 stadsarchief
 subsidies-acc
 digitaalnachtregister
@@ -820,8 +820,6 @@ apex
 eloketstaging
 formulier-test
 indienst
-ingesprek
-kavels
 kavelwinkel
 leef
 regio
@@ -987,6 +985,7 @@ datatest
 lev
 m1
 m2
+secure-test
 sem
 sng
 sngtest
@@ -1152,7 +1151,6 @@ email.security
 gisibtest
 gisservicestest
 jccbetalen
-link.pr
 officewebapps
 testzaken
 www.gisib
@@ -1433,9 +1431,6 @@ almere20
 almereconnect
 almeregeeftenergie
 almerekracht
-almerepoort
-apint
-apint2
 connect-preprod
 digitaalerfgoed
 enterpriseone-arc
@@ -1443,20 +1438,13 @@ enterpriseone-dv
 enterpriseone-py
 enterpriseone
 erfgoedhuis
-floriade
-gemeenteblad
 geoserver-signalen
 growinggreencities
-hout
 iam-acc
 iam
 ikbouwmijnhuisin
-ikonderneemin
-ikzoekeenhuis
 inkoopplein
 leef-acc
-leefbuiten
-lerenloont
 mijnict
 oens
 ondernemersplein
@@ -1467,13 +1455,14 @@ passwordreset
 planon-acc
 planon-test
 pv.diensten
+rundeck
 smap
+sportindewijk
 sportsupport
 stadsgesprekken
 svs-acc
 svs
 talentcenter
-talentcenter2
 test-kaart
 voorschool
 wachtwoordreset
@@ -2976,6 +2965,7 @@ zuidwestopznbest
 communication
 dhsbc01
 dhsbc02
+ingesprek
 preprod-mijnzorg
 reprotransfer
 vm156
@@ -4735,6 +4725,7 @@ holthees
 jkc-prod
 jkc-test
 katwijk
+kavels
 klimaat
 landhorst
 landingspage

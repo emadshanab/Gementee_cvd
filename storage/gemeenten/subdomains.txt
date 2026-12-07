@@ -1589,7 +1589,6 @@ almere20.almere.nl
 almereconnect.almere.nl
 almeregeeftenergie.almere.nl
 almerekracht.almere.nl
-almerepoort.almere.nl
 alpha.hillegom.nl
 alphen-chaam.nl
 alphenaandenrijn.nl
@@ -1911,8 +1910,6 @@ apim-scm-wpi-t.amsterdam.nl
 apim.schrijfkader.extranet.montferland.info
 apim.schrijfkader.extranet.tilburg.nl
 apim.slimgesprek.peelenmaas.nl
-apint.almere.nl
-apint2.almere.nl
 apis.regiomonitor-acc.oosterhout.nl
 app-ldn.leiden.nl
 app.acc.meldingen.amsterdam.nl
@@ -6015,7 +6012,6 @@ flexg.s-hertogenbosch.nl
 flexg2.s-hertogenbosch.nl
 flexibeleschil.rotterdam.nl
 fleximap.groningen.nl
-floriade.almere.nl
 flowise.montferland.info
 flowmailer-tracking.almelo.nl
 flowmailer-tracking.apeldoorn.nl
@@ -6408,7 +6404,6 @@ gemeentebestuur.haarlem.nl
 gemeentebestuur.heemstede.nl
 gemeentebestuur.leusden.nl
 gemeentebestuur.woudenberg.nl
-gemeenteblad.almere.nl
 gemeentehulst.nl
 gemeentehw.nl
 gemeentelijkebelastingen.harderwijk.nl
@@ -6597,6 +6592,7 @@ geoserver-acc.hoorn.nl
 geoserver-signalen.almere.nl
 geoserver-test.baarn.nl
 geoserver-test.soest.nl
+geoserver.almere.nl
 geoserver.baarn.nl
 geoserver.haarlemmermeer.nl
 geoserver.hoorn.nl
@@ -7021,7 +7017,6 @@ hotspot.gemeentebeek.nl
 hotspot.gulpen-wittem.nl
 hotspot.kerkrade.nl
 hotspot.voerendaal.nl
-hout.almere.nl
 houten.nl
 houtwijkbegroot.denhaag.nl
 hpdm.gooisemeren.nl
@@ -7616,9 +7611,7 @@ ikbouwin.acc.denhaag.nl
 ikbouwin.denhaag.nl
 ikbouwmijnhuisin.almere.nl
 iko-zgw.denhaag.nl
-ikonderneemin.almere.nl
 ikzoek.huizen.nl
-ikzoekeenhuis.almere.nl
 ilmt.heerlen.nl
 im.opmeer.nl
 image.acc-nieuwsbrief.amsterdam.nl
@@ -7658,7 +7651,6 @@ informatieplattegrond.denhaag.nl
 informatievisie.financieelportaal.etten-leur.nl
 infozuil.utrecht.nl
 infra-summit-fa.amsterdam.nl
-ingesprek.almere.nl
 ingesprek.denhelder.nl
 inhuiz.huizen.nl
 initiatiefrijk.zwolle.nl
@@ -8307,7 +8299,6 @@ katwijk.landvancuijk.nl
 katwijk.nl
 katwijs.katwijk.nl
 kavelaanbod.enschede.nl
-kavels.almere.nl
 kavels.landvancuijk.nl
 kavelsvastgoed.nijmegen.nl
 kavelwinkel.almere.nl
@@ -8609,7 +8600,6 @@ leef-acc.almere.nl
 leef-test.moerdijk.nl
 leef.almere.nl
 leef.moerdijk.nl
-leefbuiten.almere.nl
 leefcor.bergenopzoom.nl
 leefcort.bergenopzoom.nl
 leenvervoermilieuparken.rotterdam.nl
@@ -8635,7 +8625,6 @@ leidschendam-voorburg.nl
 leidschenveenaanzet.denhaag.nl
 lelystad.nl
 lerenbij.groningen.nl
-lerenloont.almere.nl
 letoplood.rotterdam.nl
 leudal-checker-preprod.leudal.nl
 leudal-checker.leudal.nl
@@ -8667,6 +8656,7 @@ lingewaard.nl
 link.burgerpanel.middendrenthe.nl
 link.capelleaandenijssel.nl
 link.mailings.deventer.nl
+link.pr.almere.nl
 link.pr.haarlemmermeer.nl
 link.pr.zwolle.nl
 link.schouwen-duiveland.nl
@@ -9121,7 +9111,6 @@ mam.purmerend.nl
 mam.simpelveld.nl
 mamrdm.rotterdam.nl
 maps-tst.groningen.nl
-maps.almere.nl
 maps.bodegraven-reeuwijk.nl
 maps.groningen.nl
 maps.moerdijk.nl
@@ -12417,6 +12406,7 @@ ruimtelijkeplannene.voerendaal.nl
 ruimtelijkerfgoed.deventer.nl
 ruimtevoorjou.groningen.nl
 ruimtevoorwerken.stichtsevecht.nl
+rundeck.almere.nl
 rust.acc.utrecht.nl
 rust.dev.utrecht.nl
 rust.utrecht.nl
@@ -12578,14 +12568,12 @@ secufiler.zaltbommel.nl
 secumailer.maasdriel.nl
 secumailer.zaltbommel.nl
 secure-t.sittard-geleen.nl
-secure-test.almere.nl
 secure-test.delft.nl
 secure-test.molenlanden.nl
 secure.aalten.nl
 secure.acc.denhaag.nl
 secure.achtkarspelen.nl
 secure.albrandswaard.nl
-secure.almere.nl
 secure.alphen-chaam.nl
 secure.ameland.nl
 secure.amsterdam.nl
@@ -13343,6 +13331,7 @@ sportencultuur.almere.nl
 sportencultuur.gorinchem.nl
 sportief.hilversum.nl
 sportief.middendrenthe.nl
+sportindewijk.almere.nl
 sportlocaties.nieuwegein.nl
 sportlocatieverhuur.wageningen.nl
 sportloket.landvancuijk.nl
@@ -13766,7 +13755,6 @@ tabsign.bergen-nh.nl
 talamin.winterswijk.nl
 talent.apeldoorn.nl
 talentcenter.almere.nl
-talentcenter2.almere.nl
 talentencoach.gemeentewestland.nl
 tasman375.groningen.nl
 taxa01.kerkrade.nl
@@ -14798,7 +14786,6 @@ vp.denhaag.nl
 vpn-extern.gooisemeren.nl
 vpn-sso.hofvantwente.nl
 vpn.almelo.nl
-vpn.almere.nl
 vpn.bergen-nh.nl
 vpn.denhaag.nl
 vpn.deurne.nl
@@ -15331,7 +15318,6 @@ werkomgeving.rotterdam.nl
 werkpakt.enschede.nl
 werkplein.venlo.nl
 werkplek-test.rheden.nl
-werkplek.almere.nl
 werkplek.amersfoort.nl
 werkplek.arnhem.nl
 werkplek.beesel.nl

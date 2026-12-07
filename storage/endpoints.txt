@@ -1733,11 +1733,9 @@ https://alleplannen.noordwestbegroot.utrecht.nl
 https://almelo-centraal.almelo.nl
 https://almelo.nl
 https://almere.nl
-https://almere20.almere.nl
 https://almereconnect.almere.nl
 https://almeregeeftenergie.almere.nl
 https://almerekracht.almere.nl
-https://almerepoort.almere.nl
 https://alphen-chaam.nl
 https://alphenaandenrijn.nl
 https://alwayson.lopik.nl
@@ -4098,7 +4096,6 @@ https://fiscalecontroleapplicatie.rotterdam.nl
 https://fisha.rotterdam.nl
 https://fit.venlo.nl
 https://flexibeleschil.rotterdam.nl
-https://floriade.almere.nl
 https://flowise.montferland.info
 https://flowmailer-tracking.almelo.nl
 https://flowmailer-tracking.bloemendaal.nl
@@ -4334,7 +4331,6 @@ https://gemeentebestuur.haarlem.nl
 https://gemeentebestuur.heemstede.nl
 https://gemeentebestuur.leusden.nl
 https://gemeentebestuur.woudenberg.nl
-https://gemeenteblad.almere.nl
 https://gemeentehulst.nl
 https://gemeentehw.nl
 https://gemeentemaasgouw.nl
@@ -4448,6 +4444,7 @@ https://geoportaaltest.enschede.nl
 https://geoproxy.s-hertogenbosch.nl
 https://geoserver-acc.hoorn.nl
 https://geoserver-signalen.almere.nl
+https://geoserver.almere.nl
 https://geoserver.haarlemmermeer.nl
 https://geoserver.hoorn.nl
 https://geoserver.nieuwegein.nl
@@ -4582,7 +4579,6 @@ https://grondwater.noordoostpolder.nl
 https://groningen.nl
 https://groot.waterland.nl
 https://grootklooster.doemee.heemstede.nl
-https://growinggreencities.almere.nl
 https://guido.asten.nl
 https://gulpen-wittem.nl
 https://gvonline.hilversum.nl
@@ -4665,7 +4661,6 @@ https://hor.denhaag.nl
 https://horizon.zoetermeer.nl
 https://horizonvdi.haarlem.nl
 https://horstaandemaas.nl
-https://hout.almere.nl
 https://houten.nl
 https://houtwijkbegroot.denhaag.nl
 https://hpdm.purmerend.nl
@@ -4945,10 +4940,7 @@ https://ik-acc.koggenland.nl
 https://ik.koggenland.nl
 https://ikbouwin.acc.denhaag.nl
 https://ikbouwin.denhaag.nl
-https://ikbouwmijnhuisin.almere.nl
-https://ikonderneemin.almere.nl
 https://ikzoek.huizen.nl
-https://ikzoekeenhuis.almere.nl
 https://images.openstad.alphenaandenrijn.nl
 https://images.openstad.utrecht.nl
 https://img.denkmee.brummen.nl
@@ -4977,7 +4969,6 @@ https://infoopkaart.steenwijkerland.nl
 https://infoplein.oosterhout.nl
 https://informatieplattegrond.denhaag.nl
 https://informatievisie.financieelportaal.etten-leur.nl
-https://ingesprek.almere.nl
 https://ingesprek.denhelder.nl
 https://inkomen-test.mijn.arnhem.nl
 https://inkomen.mijn.arnhem.nl
@@ -5345,7 +5336,6 @@ https://katwijk.landvancuijk.nl
 https://katwijk.nl
 https://katwijs.katwijk.nl
 https://kavelaanbod.enschede.nl
-https://kavels.almere.nl
 https://kavels.landvancuijk.nl
 https://kavelsvastgoed.nijmegen.nl
 https://kavelwinkel.almere.nl
@@ -5531,7 +5521,6 @@ https://leidschendam-voorburg.nl
 https://leidschenveenaanzet.denhaag.nl
 https://lelystad.nl
 https://lerenbij.groningen.nl
-https://lerenloont.almere.nl
 https://letoplood.rotterdam.nl
 https://leudal-checker-preprod.leudal.nl
 https://leudal-checker.leudal.nl
@@ -5546,6 +5535,7 @@ https://lingewaard.nl
 https://link.burgerpanel.middendrenthe.nl
 https://link.capelleaandenijssel.nl
 https://link.mailings.deventer.nl
+https://link.pr.almere.nl
 https://link.pr.zwolle.nl
 https://link.schouwen-duiveland.nl
 https://link.socialewegwijzer.meierijstad.nl
@@ -5716,7 +5706,6 @@ https://makelaar.brielle.nl
 https://makelpunt.nijmegen.nl
 https://makelpunt.openstad.enschede.nl
 https://maps-tst.groningen.nl
-https://maps.almere.nl
 https://maps.bodegraven-reeuwijk.nl
 https://maps.groningen.nl
 https://maps.moerdijk.nl
@@ -7258,6 +7247,7 @@ https://preprod-mijn.texel.nl
 https://preprod-mijn.zwolle.nl
 https://preprod-mijnaanvragen.purmerend.nl
 https://preprod-mijnaanvragensociaaldomein.venlo.nl
+https://preprod-mijninkomen.almere.nl
 https://preprod-mijninkomen.beverwijk.nl
 https://preprod-mijninkomen.defryskemarren.nl
 https://preprod-mijninkomen.denhelder.nl
@@ -7590,7 +7580,6 @@ https://regentesseplein.denhaag.nl
 https://regieportaal-test.middelburg.nl
 https://regieportaal.middelburg.nl
 https://regieportaal.nijmegen.nl
-https://regio.almere.nl
 https://regio.landvancuijk.nl
 https://regiocheckervth.acc.denhaag.nl
 https://regiocheckervth.denhaag.nl
@@ -7762,9 +7751,7 @@ https://secufiler.zaltbommel.nl
 https://secumailer.maasdriel.nl
 https://secumailer.zaltbommel.nl
 https://secure-t.sittard-geleen.nl
-https://secure-test.almere.nl
 https://secure.acc.denhaag.nl
-https://secure.almere.nl
 https://secure.delft.nl
 https://secure.denhelder.nl
 https://secure.gemeentestein.nl
@@ -8096,6 +8083,7 @@ https://sportencultuur.almere.nl
 https://sportencultuur.gorinchem.nl
 https://sportief.hilversum.nl
 https://sportief.middendrenthe.nl
+https://sportindewijk.almere.nl
 https://sportlocaties.nieuwegein.nl
 https://sportlocatieverhuur.wageningen.nl
 https://sportloket.landvancuijk.nl
@@ -8216,7 +8204,6 @@ https://subsidieloket.alkmaar.nl
 https://subsidieloket.midden-groningen.nl
 https://subsidieloket.zwolle.nl
 https://subsidieregister.denhaag.nl
-https://subsidies-acc.almere.nl
 https://subsidies-acc.breda.nl
 https://subsidies-acc.gemeentemaashorst.nl
 https://subsidies-acceptatie.gemeentewestland.nl
@@ -8307,7 +8294,6 @@ https://tabsign.bergen-nh.nl
 https://talamin.winterswijk.nl
 https://talent.apeldoorn.nl
 https://talentcenter.almere.nl
-https://talentcenter2.almere.nl
 https://taxivergunning.rotterdam.nl
 https://taxivooriedereen.rijssen-holten.nl
 https://teamplan.huizen.nl
