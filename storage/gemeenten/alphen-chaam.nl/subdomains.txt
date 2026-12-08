@@ -8,4 +8,5 @@ secure.alphen-chaam.nl
 simsite.alphen-chaam.nl
 waarmerk.alphen-chaam.nl
 website.alphen-chaam.nl
+woningbouwkaart.alphen-chaam.nl
 www.alphen-chaam.nl

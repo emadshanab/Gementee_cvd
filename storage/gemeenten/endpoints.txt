@@ -4873,7 +4873,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.alphen-chaam.nl
 https://ibzpink.amersfoort.nl
 https://ibzpink.apeldoorn.nl
 https://ibzpink.assen.nl
@@ -9097,6 +9096,7 @@ https://wonen.olst-wijhe.nl
 https://wonenin.deventer.nl
 https://wonenwelzijnenzorg.tiel.nl
 https://woningbouwkaart.aaenhunze.nl
+https://woningbouwkaart.alphen-chaam.nl
 https://woningbouwkaart.assen.nl
 https://woningbouwkaart.bladel.nl
 https://woningbouwkaart.borger-odoorn.nl

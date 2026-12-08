@@ -42,8 +42,8 @@ vpn
 werkenbij
 belastingen
 meldingen-acc
-testeloket
 woningbouwkaart
+testeloket
 gemeenteraad
 enterpriseenrollment
 formulier
