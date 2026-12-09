@@ -39,16 +39,16 @@ parkeren
 iparticipatie
 test-ipa
 vpn
+meldingen-acc
 werkenbij
 belastingen
-meldingen-acc
 woningbouwkaart
 testeloket
+api.meldingen-acc
 gemeenteraad
 enterpriseenrollment
 formulier
 adfs
-api.meldingen-acc
 pv
 ruimtelijkeplannen
 belastingbalie
@@ -57,11 +57,11 @@ berichten
 dacceptatiemidoffice
 dloket
 data
+remote
 dacceptatieloket
 openpdc
 openpub
 enterpriseregistration
-remote
 dmidoffice
 cmsoo
 loket.acceptatie
@@ -220,6 +220,7 @@ www.portal
 simform-preproductie
 subsidie
 gemeentearchief
+openstad
 mail2
 onderzoek
 werkenvoor
@@ -247,7 +248,6 @@ website
 www.test
 afval
 auth.openstad
-openstad
 nieuwsbrief
 opendata
 lyncdiscover
@@ -376,6 +376,7 @@ sociaaldomein
 dkd-test
 msoid
 ro-online
+services
 www.duurzaam
 testsiam
 mail1
@@ -518,7 +519,6 @@ parkeeracties
 relay
 idbroker
 mobility
-services
 mta-sts.raad
 edge
 gt-loket
@@ -833,6 +833,7 @@ digikoppeling-prod
 digitaalgemeenteloket
 images.openstad
 kinderburgemeester
+mijntomindebuurt
 oauth.openstad
 onlineregelen
 onlineregelenstaging
@@ -840,6 +841,7 @@ qr.digitaalgemeenteloket
 qr.testdigitaalgemeenteloket
 samenveiligwerken
 testdigitaalgemeenteloket
+testtomindebuurt
 huishoudboekje
 ems
 smartaim
@@ -1473,6 +1475,7 @@ begroten.zwammerdamdorpskern
 dkd-prod
 email.samenveiligwerken
 exchange2
+pkiprod
 test-mijnoverzicht
 testkaart
 uwdorpofwijk
@@ -5067,9 +5070,7 @@ services-p
 services-t
 sportlocaties
 tripleformst
-mijntomindebuurt
 nwk-djm02
-testtomindebuurt
 vaarvergunningen
 www.vaarvergunningen
 hetgesprekvan

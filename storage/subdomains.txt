@@ -1771,6 +1771,7 @@ api.meldingen-a.leeuwarden.nl
 api.meldingen-a.waadhoeke.nl
 api.meldingen-acc.aaenhunze.nl
 api.meldingen-acc.almere.nl
+api.meldingen-acc.alphenaandenrijn.nl
 api.meldingen-acc.apeldoorn.nl
 api.meldingen-acc.assen.nl
 api.meldingen-acc.bernheze.org
@@ -9232,6 +9233,7 @@ meldingen-a.leeuwarden.nl
 meldingen-a.waadhoeke.nl
 meldingen-acc.aaenhunze.nl
 meldingen-acc.almere.nl
+meldingen-acc.alphenaandenrijn.nl
 meldingen-acc.apeldoorn.nl
 meldingen-acc.assen.nl
 meldingen-acc.bernheze.org
@@ -9721,6 +9723,7 @@ mijntalentcenter.gemeentehulst.nl
 mijntest.bergenopzoom.nl
 mijntexeltest.texel.nl
 mijntoegang.zutphen.nl
+mijntomindebuurt.alphenaandenrijn.nl
 mijntomindebuurt.nieuwkoop.nl
 mijnuitkering.emmen.nl
 mijnuitkering.nissewaard.nl
@@ -10754,6 +10757,7 @@ openpub.waddinxveen.nl
 openpub.wageningen.nl
 openpub.zaanstad.nl
 openpubkb.stedebroec.nl
+openstad.alphenaandenrijn.nl
 openstad.apeldoorn.nl
 openstad.deventer.nl
 openstad.emmen.nl
@@ -11234,6 +11238,7 @@ pkio1.heeze-leende.nl
 pkio1.valkenswaard.nl
 pkioverheid.goirle.nl
 pkioverheid.woensdrecht.nl
+pkiprod.alphenaandenrijn.nl
 pkoppelcorsa.kerkrade.nl
 pkoppelcorsa.landgraaf.nl
 pl.gemeentewestland.nl
@@ -12212,6 +12217,7 @@ relay.overbetuwe.nl
 relay.woerden.nl
 relay2.woerden.nl
 religieuserfgoed.deventer.nl
+remote.alphenaandenrijn.nl
 remote.arnhem.nl
 remote.beverwijk.nl
 remote.borne.nl
@@ -12719,6 +12725,7 @@ services-t.nieuwegein.nl
 services-test.mookenmiddelaar.nl
 services-test.nijmegen.nl
 services.acc.ta-twd.rotterdam.nl
+services.alphenaandenrijn.nl
 services.dronten.nl
 services.ir.rotterdam.nl
 services.kaagenbraassem.nl
@@ -14251,6 +14258,7 @@ testsiam.terschelling.nl
 testsiam.vlieland.nl
 testsim.westmaasenwaal.nl
 testsuitewiz.nissewaard.nl
+testtomindebuurt.alphenaandenrijn.nl
 testtomindebuurt.nieuwkoop.nl
 testtsjinstbus.harlingen.nl
 testtsjinstbus.sudwestfryslan.nl
