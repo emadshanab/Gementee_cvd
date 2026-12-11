@@ -29,7 +29,6 @@
 2etussenrapportage2019.financien.purmerend.nl
 2etussenrapportage2020.financien.purmerend.nl
 2secure-test.enschede.nl
-2secure.amersfoort.nl
 2secure.breda.nl
 2secure.enschede.nl
 2secure.gulpen-wittem.nl
@@ -2133,7 +2132,6 @@ autodiscover.almelo.nl
 autodiscover.almere.nl
 autodiscover.alphenaandenrijn.nl
 autodiscover.ameland.nl
-autodiscover.amersfoort.nl
 autodiscover.amstelveen.nl
 autodiscover.amsterdam.nl
 autodiscover.apeldoorn.nl
@@ -2969,7 +2967,6 @@ bestanden.lingewaard.nl
 bestanden.veere.nl
 bestanden.venray.nl
 bestandenverzenden.harlingen.nl
-bestandversturen.amersfoort.nl
 bestandverzenden.leeuwarden.nl
 bestelportaal.denhaag.nl
 bestemmingsplan.rhenen.nl
@@ -4675,7 +4672,6 @@ dkd-test.purmerend.nl
 dkd-test.rijswijk.nl
 dkd.aalten.nl
 dkd.almelo.nl
-dkd.amersfoort.nl
 dkd.arnhem.nl
 dkd.berichtenverkeer.dongen.nl
 dkd.berichtenverkeer.tilburg.nl
@@ -5934,6 +5930,7 @@ fietshandhaaf.rotterdam.nl
 fietskalender.landvancuijk.nl
 fietsroutes.landvancuijk.nl
 file.vught.nl
+filecap.amersfoort.nl
 filecap.breda.nl
 filecap.bronckhorst.nl
 filecap.drimmelen.nl
@@ -6327,6 +6324,7 @@ gb-wls-05.gemert-bakel.nl
 gba-v.haarlem.nl
 gba.lelystad.nl
 gba.peelenmaas.nl
+gbamailbox.amersfoort.nl
 gbaservices.zuidplas.nl
 gbav.emmen.nl
 gbav1.amersfoort.nl
@@ -8403,7 +8401,6 @@ key2sub.apeldoorn.nl
 key2subacc.apeldoorn.nl
 key2vergunningenhelp-acc.hoorn.nl
 key2vergunningenhelp.hoorn.nl
-key2waarderen-voormeldingwoz.amersfoort.nl
 keycloackacpt.haarlem.nl
 keycloak-admin.assen.nl
 keycloak-admin.borger-odoorn.nl
@@ -10188,7 +10185,6 @@ nova.rotterdam.nl
 nqb2po1utv1e6f6lotj4cv2rl4o9flce.westvoorne.nl
 nrga.amsterdam.nl
 nrobsubsidies.rotterdam.nl
-ns.amersfoort.nl
 ns.apeldoorn.nl
 ns.delft.nl
 ns.gilzerijen.nl
@@ -10931,7 +10927,6 @@ ows-websrvc-test.groningen.nl
 ows-websrvc.groningen.nl
 ows.gis.rotterdam.nl
 ows.groningen.nl
-p-2secure.amersfoort.nl
 p.amsterdam.nl
 p8-test.zwolle.nl
 p8.zwolle.nl
@@ -12414,6 +12409,7 @@ ruimtevoorjou.groningen.nl
 ruimtevoorwerken.stichtsevecht.nl
 rundeck.almere.nl
 rust.acc.utrecht.nl
+rust.amersfoort.nl
 rust.dev.utrecht.nl
 rust.utrecht.nl
 rv5emvacjlmbma5ci61liksrlv1dkics.winterswijk.nl
@@ -13311,6 +13307,7 @@ spf-ogone02.asten.nl
 spf-ogone02.someren.nl
 spf-wind.asten.nl
 spf-wind.someren.nl
+spf.amersfoort.nl
 spf.kaagenbraassem.nl
 spf.urk.nl
 spin.ede.nl
@@ -13519,6 +13516,7 @@ stemvan.opsterland.nl
 stemvan.wageningen.nl
 stevensbeek.landvancuijk.nl
 stichtsevecht.nl
+stijl.amersfoort.nl
 stoepvrij.groningen.nl
 stolpersteine.groningen.nl
 storage.hillegom.nl
@@ -14044,6 +14042,7 @@ test-zac.gemert-bakel.nl
 test.aalsmeer.nl
 test.achtkarspelen.nl
 test.afspraakmaken.dronten.nl
+test.amersfoort.nl
 test.amstelveen.nl
 test.api.tod.leiden.nl
 test.beesel.nl
@@ -14464,6 +14463,7 @@ tve.brummen.nl
 tvm.acc.amsterdam.nl
 twd.rotterdam.nl
 twenterand.nl
+twinfield.spf.amersfoort.nl
 tyn-makelaar.tynaarlo.nl
 tynaarlo.nl
 typo3.borger-odoorn.nl
@@ -14659,6 +14659,8 @@ vergunningen.leiden.nl
 vergunningen.rheden.nl
 vergunningen.westervoort.nl
 vergunningen.zandvoort.nl
+vergunningenportaal-acc.amersfoort.nl
+vergunningenportaal.amersfoort.nl
 vergunningentoets.meppel.nl
 vergunningintaker-acceptatie.oldenzaal.nl
 vergunningintaker-preprod.aalten.nl
@@ -15326,7 +15328,6 @@ werkomgeving.rotterdam.nl
 werkpakt.enschede.nl
 werkplein.venlo.nl
 werkplek-test.rheden.nl
-werkplek.amersfoort.nl
 werkplek.arnhem.nl
 werkplek.beesel.nl
 werkplek.bodegraven-reeuwijk.nl
@@ -15446,12 +15447,14 @@ wijkparkdelftlanden.emmen.nl
 wijkprofiel.rotterdam.nl
 wijkraad.rotterdam.nl
 wijkteam-acc.katwijk.nl
+wijkteam-bewustwording.amersfoort.nl
 wijkteam-care4.katwijk.nl
 wijkteam-cursus.katwijk.nl
 wijkteam-tst.katwijk.nl
 wijkteam.hollandskroon.nl
 wijkteam.katwijk.nl
 wijkteam.schagen.nl
+wijkteam.spf.amersfoort.nl
 wijkteams.almere.nl
 wijkteams.zwolle.nl
 wijkvernieuwing.groningen.nl

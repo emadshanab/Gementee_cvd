@@ -88,7 +88,6 @@ http://autodiscover.alkmaar.nl
 http://autodiscover.almelo.nl
 http://autodiscover.alphenaandenrijn.nl
 http://autodiscover.ameland.nl
-http://autodiscover.amersfoort.nl
 http://autodiscover.amstelveen.nl
 http://autodiscover.amsterdam.nl
 http://autodiscover.arnhem.nl
@@ -1777,6 +1776,7 @@ https://anyconnect.vught.nl
 https://aov.groningen.nl
 https://aov.helmond.nl
 https://aov.smallingerland.nl
+https://aovpn.amersfoort.nl
 https://aovpn.bergen.nl
 https://apex.almere.nl
 https://aphrodite-am-afspraak.it4d.azure.amsterdam.nl
@@ -4054,6 +4054,7 @@ https://fgt.amstelveen.nl
 https://fietshandhaaf.rotterdam.nl
 https://fietskalender.landvancuijk.nl
 https://fietsroutes.landvancuijk.nl
+https://filecap.amersfoort.nl
 https://filecap.breda.nl
 https://filecap.drimmelen.nl
 https://filecap.epe.nl
@@ -4159,6 +4160,7 @@ https://formulier-acc.nederbetuwe.nl
 https://formulier-test.hethogeland.nl
 https://formulier.accp.nijmegen.nl
 https://formulier.accp.s-hertogenbosch.nl
+https://formulier.amersfoort.nl
 https://formulier.assen.nl
 https://formulier.borger-odoorn.nl
 https://formulier.breda.nl
@@ -4451,6 +4453,7 @@ https://geoserveradmin.hoorn.nl
 https://geoservices.denhaag.nl
 https://geoservices.test.denhaag.nl
 https://geotest.goirle.nl
+https://geovisia.amersfoort.nl
 https://geovisia.harlingen.nl
 https://geovisia.sudwestfryslan.nl
 https://geoweb.haarlemmermeer.nl
@@ -4668,7 +4671,6 @@ https://hrpr.dev.denhaag.nl
 https://htb-prod.gemeente-steenbergen.nl
 https://hub.gemeentemaastricht.nl
 https://huishoudboekje.acc.utrecht.nl
-https://huishoudboekje.amersfoort.nl
 https://huishoudboekje.utrecht.nl
 https://huisnet.nieuwegein.nl
 https://huisnettest.nieuwegein.nl
@@ -4871,7 +4873,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.amersfoort.nl
 https://ibzpink.apeldoorn.nl
 https://ibzpink.assen.nl
 https://ibzpink.asten.nl
@@ -5654,6 +5655,7 @@ https://m.utrecht.nl
 https://m.voorst.nl
 https://m.waterland.nl
 https://m1es43jaernkt9g069l60mcdofqt4l39.westvoorne.nl
+https://m2m.amersfoort.nl
 https://maasdriel.nl
 https://maasgouw-checker-preprod.gemeentemaasgouw.nl
 https://maasgouw-checker.gemeentemaasgouw.nl
@@ -7666,6 +7668,7 @@ https://ruimtelijkeplannen.veldhoven.nl
 https://ruimtevoorjou.groningen.nl
 https://ruimtevoorwerken.stichtsevecht.nl
 https://rust.acc.utrecht.nl
+https://rust.amersfoort.nl
 https://rust.dev.utrecht.nl
 https://rust.utrecht.nl
 https://rv5emvacjlmbma5ci61liksrlv1dkics.winterswijk.nl
@@ -8148,6 +8151,7 @@ https://stemvan.opsterland.nl
 https://stemvan.wageningen.nl
 https://stevensbeek.landvancuijk.nl
 https://stichtsevecht.nl
+https://stijl.amersfoort.nl
 https://storage.slimdigitaalwerken.acc.utrecht.nl
 https://storage.slimdigitaalwerken.utrecht.nl
 https://storing.denhaag.nl
@@ -8686,6 +8690,8 @@ https://vergunningen.groningen.nl
 https://vergunningen.leiden.nl
 https://vergunningen.rheden.nl
 https://vergunningen.westervoort.nl
+https://vergunningenportaal-acc.amersfoort.nl
+https://vergunningenportaal.amersfoort.nl
 https://vergunningintaker-acceptatie.oldenzaal.nl
 https://vergunningintaker-preprod.aalten.nl
 https://vergunningintaker-preprod.eemsdelta.nl
@@ -8980,7 +8986,6 @@ https://werkenvoor.westerkwartier.nl
 https://werkomgeving.beesel.nl
 https://werkomgeving.rotterdam.nl
 https://werkpakt.enschede.nl
-https://werkplek.amersfoort.nl
 https://werkplek.buren.nl
 https://werkplek.derondevenen.nl
 https://werkplek.eijsden-margraten.nl
