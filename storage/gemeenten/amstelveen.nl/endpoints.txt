@@ -1,7 +1,9 @@
 http://autodiscover.amstelveen.nl
 https://amstelveen.nl
+https://amstelveenpas.amstelveen.nl
 https://atlas.amstelveen.nl
 https://beeldbank.amstelveen.nl
+https://betalen.amstelveen.nl
 https://data.amstelveen.nl
 https://denkmee.amstelveen.nl
 https://documenten.acceptatie.amstelveen.nl
@@ -13,10 +15,10 @@ https://energieloket.amstelveen.nl
 https://fgt.amstelveen.nl
 https://loket.acceptatie.amstelveen.nl
 https://loket.amstelveen.nl
-https://loket.test.amstelveen.nl
 https://mijnzorg-acc.amstelveen.nl
 https://mijnzorg.amstelveen.nl
 https://socialekaart.amstelveen.nl
+https://test.data.amstelveen.nl
 https://werkenvoor.acceptatie.amstelveen.nl
 https://werkenvoor.amstelveen.nl
 https://www.acceptatie.amstelveen.nl

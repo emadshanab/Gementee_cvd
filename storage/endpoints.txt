@@ -1750,6 +1750,7 @@ https://amersfoort.nl
 https://ami-tst.amsterdam.nl
 https://ami.amsterdam.nl
 https://amstelveen.nl
+https://amstelveenpas.amstelveen.nl
 https://amsterdaminbeeld.amsterdam.nl
 https://amvi-acc.amsterdam.nl
 https://amvi.amsterdam.nl
@@ -2503,6 +2504,7 @@ https://betaaltoolsorga-acc.rotterdam.nl
 https://betaaltoolsorga.rotterdam.nl
 https://betalen.aalsmeer.nl
 https://betalen.almere.nl
+https://betalen.amstelveen.nl
 https://betalen.amsterdam.nl
 https://betalen.barneveld.nl
 https://betalen.bergen-nh.nl
@@ -5625,7 +5627,6 @@ https://loket.sliedrecht.nl
 https://loket.smallingerland.nl
 https://loket.steenwijkerland.nl
 https://loket.test.aalsmeer.nl
-https://loket.test.amstelveen.nl
 https://loket.texel.nl
 https://loket.uithoorn.nl
 https://loket.veendam.nl
@@ -8403,6 +8404,7 @@ https://test.belastingportaal.opmeer.nl
 https://test.beverwijk.nl
 https://test.brunssum.nl
 https://test.data.aalsmeer.nl
+https://test.data.amstelveen.nl
 https://test.designsystem.leiden.nl
 https://test.drimmelen.nl
 https://test.eijsden-margraten.nl

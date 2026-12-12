@@ -77,6 +77,7 @@ connect
 beeldbank
 digikoppeling-test
 login
+_autodiscover._tcp
 preprodbroker
 flowmailer-tracking
 hybrid
@@ -89,7 +90,6 @@ acc-openzaak
 keycloak
 notificaties
 simcms-open
-_autodiscover._tcp
 abc
 acc-contact
 acc-formulier
@@ -455,6 +455,7 @@ mijnoverzicht
 test-zaakloket
 zaakloket
 aovpn
+id
 assets
 cms.openstad
 dev
@@ -596,6 +597,7 @@ activesync
 crl
 spf
 email.mail.denkmee
+idtst
 acc.meldingen
 api.acc.meldingen
 bi
@@ -621,7 +623,6 @@ test-office-addin
 test-zac
 vastgoed
 accdrop
-id
 zaak-acc
 eforms
 acceptatieloket
@@ -805,6 +806,7 @@ edienstenburgerzaken-test3
 digikoppelingm
 autodiscover.raad
 edienstenburgerzaken.test
+test.data
 aanvragen
 datalab
 test-subsidiebeheer
@@ -977,7 +979,6 @@ qr-acc
 publicatie
 squit2go-backoffice
 wijzer
-idtst
 joinconnect
 bor-acc
 acceptatie.intranet
@@ -1379,7 +1380,6 @@ webapps
 aalsmeerpas
 email.mail.participatie
 mail.participatie
-test.data
 aalten-checker-preprod
 aalten-checker
 dmz-websrv
@@ -1508,9 +1508,11 @@ vergunningenportaal
 wcs
 wijkteam-bewustwording
 wijkteam.spf
+amstelveenpas
 documenten.acceptatie
 fgt
 mail.denkmee
+ondertekenen
 webmailpost
 werkenvoor.acceptatie
 zorgvlied.acceptatie
