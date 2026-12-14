@@ -73,11 +73,11 @@ kaart
 doemee
 podiumd-logs
 cloudadapter-test
+_autodiscover._tcp
 connect
 beeldbank
 digikoppeling-test
 login
-_autodiscover._tcp
 preprodbroker
 flowmailer-tracking
 hybrid
@@ -332,6 +332,7 @@ gisibgeoserver
 beeldbank-bo
 makelaar
 belastingen-acc
+services
 api
 belastingbalie.acc
 bestemmingsplannen
@@ -374,11 +375,9 @@ authenticatie
 projecten
 zoeken
 diensten
-sociaaldomein
 dkd-test
 msoid
 ro-online
-services
 www.duurzaam
 testsiam
 mail1
@@ -453,6 +452,7 @@ www2
 energieloket
 de
 brandweer
+sociaaldomein
 mijnoverzicht
 test-zaakloket
 zaakloket
@@ -587,7 +587,6 @@ mijn-test
 3d
 english
 link.pr
-planon
 stadsarchief
 subsidies-acc
 digitaalnachtregister
@@ -614,7 +613,6 @@ digitaleplannen
 gbi
 gpa
 parkeerapp
-smartdoc
 stadspas
 afvalwijzer
 digid
@@ -827,6 +825,7 @@ iam
 indienst
 kavelwinkel
 leef
+planon
 regio
 snelbalietest
 sportencultuur
@@ -836,7 +835,6 @@ dex.meldingen
 digikoppeling-prod
 digitaalgemeenteloket
 images.openstad
-kinderburgemeester
 mijntomindebuurt
 oauth.openstad
 onlineregelen
@@ -886,12 +884,13 @@ welstand
 www.participatie
 cc
 fm
-intranetacc
+maatwerk
 mas
 mo
-ndes
+nedbrk
 nextcloud
 octobox
+office
 tijdschrijven
 uitvaartagenda
 www.stadspas
@@ -1249,6 +1248,7 @@ cmsembrace
 embrace
 koppelvlakken
 pre-inloggen
+smartdoc
 publieksbalie
 actief
 agenda
@@ -1485,6 +1485,7 @@ centrumbegroot
 dkd-prod
 email.samenveiligwerken
 exchange2
+kinderburgemeester
 pkiprod
 test-mijnoverzicht
 testkaart
@@ -2497,6 +2498,7 @@ zxy-cloud
 2connect-acc
 2connect-tst
 2connect
+a2tijdschrijven
 adiko
 adp
 adpa
@@ -2506,8 +2508,10 @@ agis
 amo
 atijdschrijven
 atlasacc
+bagacc
 bewegen
 cctst
+cms-topvorm
 cognosweb
 cognoswebacc
 cognoswebbi
@@ -2516,9 +2520,8 @@ cryptacc
 csp-report
 dagbesteding
 diko
-dis4piv
-dis4pivacc
 energiepunt
+fietsnetwerk
 financials-acc
 financials
 fm01
@@ -2528,26 +2531,27 @@ gn2connect
 gpg
 gps
 gpt
-hoogbouw
 key2sub
 key2subacc
 kofaxta
 kofaxtaacc
 maatwerkacc
-matenpark
-mheenpark
+mail.energiepunt
 mijngeldzakenacc
 ndesapeldoorn
+nedbgt
+nedbgtacc
+nedbrkacc
 nedbrw
 nedbrwacc
+nucavm
+octobox-dossiers
+octobox-valideren
 pilot-digitaleplannen
-prijsvraag-zwembad
 proto
 riv
 riviewer
-smartdocacc
-sociaaldomeinacc
-stadspark
+services-acceptatie
 talent
 test-e-loket
 test-topvorm
@@ -2555,6 +2559,7 @@ topvorm
 uitvaartagenda-dev
 uitvaartagenda-staging
 uitvaartagenda-test
+url-click-protection
 violix
 violixacc
 www.energiepunt
@@ -2794,7 +2799,6 @@ databridge
 jcc-afspraken
 key2bag-test
 loo-tv
-nedbrk
 nedbrkinleesservice
 nedgeoservices
 nedmagazijn
@@ -3391,7 +3395,6 @@ kennisquiz
 ket
 klimaatraad
 link.mailings
-maatwerk
 mijnwoonomgeving
 mta-sts.pop
 nieuweburgemeester
@@ -4713,6 +4716,7 @@ jzd-test
 jzd
 kluis
 meet2
+ndes
 ontwikkelplein
 provconnect
 roemte
@@ -7296,6 +7300,7 @@ www.www.www.m
 www7.mis
 awmail
 geoportal
+intranetacc
 klicwion
 secure1ev
 secure1t
@@ -7389,7 +7394,6 @@ jlmchvf8gqie0qkcqc2eafq14kavhedq
 klantcontactc
 mq1h1ojto6o9ia3rcsdb5jprtltiiro4
 office.com
-office
 ovhfpkad29gr0sv6rebb1eq6f64ej029
 pavhugko889bbu78irub58uvhs2gb7t1
 planning
