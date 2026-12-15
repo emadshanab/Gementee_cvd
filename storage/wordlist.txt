@@ -68,12 +68,12 @@ loket.acceptatie
 denkmee
 osb
 acc-podiumd-logs
+_autodiscover._tcp
 omgevingsvisie
 kaart
 doemee
 podiumd-logs
 cloudadapter-test
-_autodiscover._tcp
 connect
 beeldbank
 digikoppeling-test
@@ -616,6 +616,7 @@ parkeerapp
 stadspas
 afvalwijzer
 digid
+mijnafval
 bedrijfsafval
 test-contact
 test-office-addin
@@ -894,6 +895,7 @@ office
 tijdschrijven
 uitvaartagenda
 www.stadspas
+afspraak-test
 digikoppelingtst
 leerplein
 nieuwkomers
@@ -1283,7 +1285,6 @@ uitvaart
 blik
 decos
 mform
-mijnafval
 mstat
 smtp01
 apigw
@@ -2564,9 +2565,12 @@ violix
 violixacc
 www.energiepunt
 wwwt
+arnhemnlmeetup.aanmelden
+broker-mijngeldzaken
 edienstenweni-test
 edienstenweni
 geo1
+goedemoed.aanmelden
 inkomen-test.mijn
 inkomen.mijn
 inzamelkalender
@@ -2576,9 +2580,14 @@ jaarverslag
 loketacc
 meedenken
 mfa-rooster
+preprod-broker-mijngeldzaken
 preprod-mijngeldzaken
 wWW
 www.meedenken
+www.mijnafval
+www.openpdc
+www.openpub
+www.sslvpn
 acc-gpp-burgerportaal
 acc-podiumd.sschosting.nl
 ananke
@@ -6023,7 +6032,6 @@ pw-specificatie
 sportenbeweeg
 taxivooriedereen
 timetell
-afspraak-test
 cloudconnector-test
 emagazine2030
 foto-bo
