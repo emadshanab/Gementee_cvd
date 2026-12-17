@@ -28,8 +28,8 @@ eloket
 acc
 meldingen
 dkd
-broker
 werkplek
+broker
 api.meldingen
 portal
 afspraak
@@ -256,6 +256,7 @@ opendata
 lyncdiscover
 pabc
 test-mijn
+gateway
 guest
 publicroam
 simcms-preproductie
@@ -319,7 +320,6 @@ kcc
 aeolus
 radius
 mijnsociaaldomein
-gateway
 atlas
 midoffice
 participatie
@@ -2747,6 +2747,7 @@ wwwg.mijnplein
 wwwk.duurzaam
 wwwm.vastgoed
 wwwy.english
+acc.plannen
 deschop.acceptatie
 deschop
 guido

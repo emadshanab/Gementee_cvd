@@ -525,7 +525,6 @@ http://ows-emssapi.groningen.nl
 http://ows-websrvc-test.groningen.nl
 http://panel.almere.nl
 http://piptest.waddinxveen.nl
-http://plannen.asten.nl
 http://pm-bounces.venlo.nl
 http://pmg.venlo.nl
 http://podiumd-logs.rotterdam.nl
@@ -1455,6 +1454,7 @@ https://acc.omslagroute.amsterdam.nl
 https://acc.onderwijssubsidies.amsterdam.nl
 https://acc.onderzoek.amsterdam.nl
 https://acc.openstad.amsterdam.nl
+https://acc.plannen.asten.nl
 https://acc.quotumtool.amsterdam.nl
 https://acc.reimerswaal.nl
 https://acc.rotterdam.nl
@@ -1506,7 +1506,6 @@ https://acceptatie-open.tubbergen.nl
 https://acceptatie-open.zutphen.nl
 https://acceptatie-zaaksysteem.soest.nl
 https://acceptatie.alphen-chaam.nl
-https://acceptatie.asten.nl
 https://acceptatie.baarle-nassau.nl
 https://acceptatie.delft.nl
 https://acceptatie.dewolden.nl
@@ -2087,7 +2086,6 @@ https://assets.oostgelre.nl
 https://assetvalue.rotterdam.nl
 https://assistent.amsterdam.nl
 https://assistenttrainer.amsterdam.nl
-https://asten.nl
 https://ateliers.amsterdam.nl
 https://atijdschrijven.apeldoorn.nl
 https://atlas-acc.aaenhunze.nl
@@ -3243,8 +3241,6 @@ https://denkmee.waterland.nl
 https://denkmee.wormerland.nl
 https://denkmee.woudenberg.nl
 https://derondevenen.nl
-https://deschop.acceptatie.asten.nl
-https://deschop.asten.nl
 https://design.hoorn.nl
 https://designsystem.amsterdam.nl
 https://designsystem.leiden.nl
@@ -4729,7 +4725,6 @@ https://grondwater.noordoostpolder.nl
 https://groningen.nl
 https://groot.waterland.nl
 https://grootklooster.doemee.heemstede.nl
-https://guido.asten.nl
 https://gulpen-wittem.nl
 https://gvonline.hilversum.nl
 https://gwo.lopik.nl
@@ -5048,7 +5043,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.asten.nl
 https://ibzpink.baarle-nassau.nl
 https://ibzpink.beekdaelen.nl
 https://ibzpink.bergeijk.nl
@@ -6699,6 +6693,7 @@ https://objecttypen.venray.nl
 https://objecttypen.vught.nl
 https://objecttypen.westbetuwe.nl
 https://objecttypen.zwolle.nl
+https://obsurv.asten.nl
 https://obsurv.heerde.nl
 https://obsurv.loonopzand.nl
 https://obsurv.sittard-geleen.nl
@@ -7290,6 +7285,7 @@ https://pki.helmond.nl
 https://pki.olst-wijhe.nl
 https://pki.rotterdam.nl
 https://plangids.amsterdam.nl
+https://plannen.asten.nl
 https://plannen.horstaandemaas.nl
 https://plannen.someren.nl
 https://plannen.venray.nl
@@ -7757,11 +7753,9 @@ https://qr.tubbergen.nl
 https://qr.zaanstad.nl
 https://qui4d7se76o4mspiaj9nlkct1peo2gsc.westerwolde.nl
 https://quotumtool.amsterdam.nl
-https://raad.acceptatie.asten.nl
 https://raad.acceptatie.someren.nl
 https://raad.alblasserdam.nl
 https://raad.albrandswaard.nl
-https://raad.asten.nl
 https://raad.bergendal.nl
 https://raad.dordrecht.nl
 https://raad.gemeente-steenbergen.nl
@@ -7983,8 +7977,10 @@ https://scim.noordwijk.nl
 https://scribo.horstaandemaas.nl
 https://sd-zgw.acc.denhaag.nl
 https://sd-zgw.denhaag.nl
+https://sd.asten.nl
 https://sd2-zgw.acc.denhaag.nl
 https://sd2-zgw.test.denhaag.nl
+https://sdtest.asten.nl
 https://sdv-a.zwolle.nl
 https://sdv-p.zwolle.nl
 https://sdv-t.zwolle.nl
@@ -8306,7 +8302,6 @@ https://sow.olst-wijhe.nl
 https://sp.brielle.nl
 https://spa4dweb.amsterdam.nl
 https://spelenapp.loonopzand.nl
-https://spf-wind.asten.nl
 https://spf-wind.someren.nl
 https://spinajaar.haarlemmermeer.nl
 https://spivoorjaar.haarlemmermeer.nl
@@ -9247,6 +9242,7 @@ https://werkgever.werkeninkomen.amsterdam.nl
 https://werkomgeving.beesel.nl
 https://werkomgeving.rotterdam.nl
 https://werkpakt.enschede.nl
+https://werkplek.asten.nl
 https://werkplek.buren.nl
 https://werkplek.derondevenen.nl
 https://werkplek.eijsden-margraten.nl
@@ -9498,7 +9494,6 @@ https://www.ariba.amsterdam.nl
 https://www.arnhem.nl
 https://www.arrangementen.landvancuijk.nl
 https://www.assen.nl
-https://www.asten.nl
 https://www.baarle-nassau.nl
 https://www.baarn.nl
 https://www.bag-vwes11.westerwolde.nl

@@ -1,3 +1,4 @@
+acc.plannen.asten.nl
 acceptatie.asten.nl
 afspraken.asten.nl
 asten.nl
@@ -9,6 +10,7 @@ deschop.asten.nl
 dk.asten.nl
 dktest.asten.nl
 eloket.asten.nl
+gateway.asten.nl
 guido.asten.nl
 iburgerzaken.asten.nl
 ibzpink.asten.nl
@@ -27,4 +29,5 @@ spf-ogone02.asten.nl
 spf-wind.asten.nl
 testeloket.asten.nl
 testmeldingen.asten.nl
+werkplek.asten.nl
 www.asten.nl

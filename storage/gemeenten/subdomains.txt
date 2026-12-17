@@ -961,6 +961,7 @@ acc.piwik.echt-susteren.nl
 acc.piwik.halderberge.nl
 acc.piwik.roosendaal.nl
 acc.piwik.venlo.nl
+acc.plannen.asten.nl
 acc.quotumtool.amsterdam.nl
 acc.rabbitmq.datapunt.amsterdam.nl
 acc.registraties.amsterdam.nl
@@ -6522,6 +6523,7 @@ gasten.lansingerland.nl
 gasten.simpelveld.nl
 gasten.voerendaal.nl
 gasten.westmaasenwaal.nl
+gateway.asten.nl
 gateway.gemeentewestland.nl
 gateway.groningen.nl
 gateway.heerenveen.nl
@@ -15811,6 +15813,7 @@ werkpakt.enschede.nl
 werkplein.venlo.nl
 werkplek-test.rheden.nl
 werkplek.arnhem.nl
+werkplek.asten.nl
 werkplek.beesel.nl
 werkplek.bodegraven-reeuwijk.nl
 werkplek.buren.nl
