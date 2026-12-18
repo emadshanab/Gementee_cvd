@@ -2188,6 +2188,7 @@ autodiscover.amsterdam.nl
 autodiscover.apeldoorn.nl
 autodiscover.arnhem.nl
 autodiscover.asten.nl
+autodiscover.baarle-nassau.nl
 autodiscover.baarn.nl
 autodiscover.barneveld.nl
 autodiscover.bergen-nh.nl
@@ -16050,6 +16051,7 @@ woningbouw.buren.nl
 woningbouwkaart.aaenhunze.nl
 woningbouwkaart.alphen-chaam.nl
 woningbouwkaart.assen.nl
+woningbouwkaart.baarle-nassau.nl
 woningbouwkaart.bladel.nl
 woningbouwkaart.borger-odoorn.nl
 woningbouwkaart.boxtel.nl

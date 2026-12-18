@@ -71,6 +71,7 @@ http://autodiscover.ameland.nl
 http://autodiscover.amstelveen.nl
 http://autodiscover.arnhem.nl
 http://autodiscover.asten.nl
+http://autodiscover.baarle-nassau.nl
 http://autodiscover.baarn.nl
 http://autodiscover.barneveld.nl
 http://autodiscover.bergen-nh.nl
@@ -5043,7 +5044,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.baarle-nassau.nl
 https://ibzpink.beekdaelen.nl
 https://ibzpink.bergeijk.nl
 https://ibzpink.bergen.nl
@@ -9360,6 +9360,7 @@ https://wonenwelzijnenzorg.tiel.nl
 https://woningbouwkaart.aaenhunze.nl
 https://woningbouwkaart.alphen-chaam.nl
 https://woningbouwkaart.assen.nl
+https://woningbouwkaart.baarle-nassau.nl
 https://woningbouwkaart.bladel.nl
 https://woningbouwkaart.borger-odoorn.nl
 https://woningbouwkaart.boxtel.nl

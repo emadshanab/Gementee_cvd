@@ -1,5 +1,6 @@
 acceptatie.baarle-nassau.nl
 afspraken.baarle-nassau.nl
+autodiscover.baarle-nassau.nl
 baarle-nassau.nl
 berichten.baarle-nassau.nl
 digitaalnachtregister.baarle-nassau.nl
@@ -9,4 +10,5 @@ ibzpink.baarle-nassau.nl
 secure.baarle-nassau.nl
 simsite.baarle-nassau.nl
 waarmerk.baarle-nassau.nl
+woningbouwkaart.baarle-nassau.nl
 www.baarle-nassau.nl

@@ -40,9 +40,9 @@ iparticipatie
 test-ipa
 vpn
 meldingen-acc
+woningbouwkaart
 werkenbij
 belastingen
-woningbouwkaart
 gemeenteraad
 testeloket
 api.meldingen-acc
