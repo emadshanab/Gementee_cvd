@@ -66,9 +66,9 @@ dmidoffice
 cmsoo
 loket.acceptatie
 denkmee
+_autodiscover._tcp
 osb
 acc-podiumd-logs
-_autodiscover._tcp
 omgevingsvisie
 kaart
 doemee
@@ -475,6 +475,7 @@ test-keycloak-admin
 test-keycloak
 test-openklant
 test-openzaak
+prod
 kaartviewer
 zaak
 personeelsplanning
@@ -724,7 +725,6 @@ webdav
 webformulieren
 klantportaal.acc
 preprodidbroker
-prod
 grondwater
 www.ruimtelijkeplannen
 zorgloket

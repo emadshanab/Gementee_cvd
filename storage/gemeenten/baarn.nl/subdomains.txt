@@ -1,3 +1,4 @@
+_autodiscover._tcp.baarn.nl
 autodiscover.baarn.nl
 baarn.nl
 beeldbank-bo.baarn.nl
@@ -23,8 +24,10 @@ neuron.test.baarn.nl
 open.baarn.nl
 preprod-woz-portaal-eemnes.baarn.nl
 probeer.baarn.nl
+prod.baarn.nl
 simcms.baarn.nl
 simsite.baarn.nl
+test.baarn.nl
 woz-portaal-eemnes.baarn.nl
 woz-portaal.baarn.nl
 www.baarn.nl

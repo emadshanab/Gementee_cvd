@@ -162,6 +162,7 @@ _autodiscover._tcp.ameland.nl
 _autodiscover._tcp.amstelveen.nl
 _autodiscover._tcp.apeldoorn.nl
 _autodiscover._tcp.arnhem.nl
+_autodiscover._tcp.baarn.nl
 _autodiscover._tcp.barendrecht.nl
 _autodiscover._tcp.bergeijk.nl
 _autodiscover._tcp.boxtel.nl
@@ -12311,6 +12312,7 @@ probeer.zwartewaterland.nl
 probeerq.winterswijk.nl
 prod-kodision-cli.sudwestfryslan.nl
 prod-surveys3.ggd.amsterdam.nl
+prod.baarn.nl
 prod.digikoppeling.schiedam.nl
 prod.drechterland.nl
 prod.enkhuizen.nl
@@ -14514,6 +14516,7 @@ test.afspraakmaken.dronten.nl
 test.amersfoort.nl
 test.amstelveen.nl
 test.api.tod.leiden.nl
+test.baarn.nl
 test.beesel.nl
 test.belastingloket.medemblik.nl
 test.belastingportaal.nissewaard.nl

@@ -1,5 +1,5 @@
 http://autodiscover.baarn.nl
-http://baarn.nl
+https://baarn.nl
 https://beeldbank-bo.baarn.nl
 https://beeldbank.baarn.nl
 https://edienstenburgerzaken-test.baarn.nl

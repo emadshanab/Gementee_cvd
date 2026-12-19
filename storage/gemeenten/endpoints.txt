@@ -282,7 +282,6 @@ http://autodiscover.zuidplas.nl
 http://autodiscover.zwijndrecht.nl
 http://autodiscover.zwolle.nl
 http://az-acc.mijn.amsterdam.nl
-http://baarn.nl
 http://backstagevgso.ont.amsterdam.nl
 http://becpo.acc.topdesk.denhaag.nl
 http://becpo.topdesk.denhaag.nl
@@ -2192,6 +2191,7 @@ https://awtunnel.roermond.nl
 https://awtunnel.venlo.nl
 https://awtunnel.weert.nl
 https://baarle-nassau.nl
+https://baarn.nl
 https://backend-dvg.acc.rotterdam.nl
 https://backend-dvg.acc.stadsarchief.rotterdam.nl
 https://backend-dvg.rotterdam.nl
