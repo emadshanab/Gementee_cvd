@@ -1,4 +1,5 @@
 _autodiscover._tcp.barendrecht.nl
+acceptatie.barendrecht.nl
 barendrecht.nl
 edienstenaanvragensd-acceptatie.barendrecht.nl
 edienstenaanvragensd.barendrecht.nl
@@ -21,4 +22,5 @@ pwa.barendrecht.nl
 secure.barendrecht.nl
 simcms.barendrecht.nl
 verkiezingen.barendrecht.nl
+waarmerk.barendrecht.nl
 www.barendrecht.nl

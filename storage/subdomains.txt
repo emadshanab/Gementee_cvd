@@ -1078,6 +1078,7 @@ acceptatie.alphen-chaam.nl
 acceptatie.amstelveen.nl
 acceptatie.asten.nl
 acceptatie.baarle-nassau.nl
+acceptatie.barendrecht.nl
 acceptatie.borne.nl
 acceptatie.boxtel.nl
 acceptatie.culemborg.nl
@@ -15389,6 +15390,7 @@ waarmerk.almelo.nl
 waarmerk.alphen-chaam.nl
 waarmerk.assen.nl
 waarmerk.baarle-nassau.nl
+waarmerk.barendrecht.nl
 waarmerk.beuningen.nl
 waarmerk.blaricum.nl
 waarmerk.borger-odoorn.nl
