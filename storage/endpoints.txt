@@ -858,6 +858,8 @@ https://aanvraagparkerenacc.groningen.nl
 https://aanvraagstaging.waalwijk.nl
 https://aanvragenbijstand-preprod.zoetermeer.nl
 https://aanvragenbijstand.zoetermeer.nl
+https://aanvragenmeedoenin-acc.barneveld.nl
+https://aanvragenmeedoenin.barneveld.nl
 https://aanvragenpreprod.hillegom.nl
 https://aanvragenpreprod.lisse.nl
 https://aanvragenpreprod.teylingen.nl
@@ -1602,6 +1604,7 @@ https://admin.heitje.heerlen.nl
 https://admin.open.ede.nl
 https://admin.openstad.amsterdam.nl
 https://admin.openstad.apeldoorn.nl
+https://admin.openstad.barneveld.nl
 https://admin.openstad.deventer.nl
 https://admin.openstad.enschede.nl
 https://admin.openstad.gemeentewestland.nl
@@ -1982,6 +1985,7 @@ https://api.meldingen.zoeterwoude.nl
 https://api.meldingen.zundert.nl
 https://api.openstad.amsterdam.nl
 https://api.openstad.apeldoorn.nl
+https://api.openstad.barneveld.nl
 https://api.openstad.deventer.nl
 https://api.openstad.enschede.nl
 https://api.openstad.gemeentewestland.nl
@@ -2121,6 +2125,7 @@ https://auth.lelystad.nl
 https://auth.login.denkmee.tilburg.nl
 https://auth.openstad.amsterdam.nl
 https://auth.openstad.apeldoorn.nl
+https://auth.openstad.barneveld.nl
 https://auth.openstad.deventer.nl
 https://auth.openstad.enschede.nl
 https://auth.openstad.gemeentewestland.nl
@@ -2497,6 +2502,7 @@ https://berichten.aalten.nl
 https://berichten.alphen-chaam.nl
 https://berichten.assen.nl
 https://berichten.baarle-nassau.nl
+https://berichten.barneveld.nl
 https://berichten.bergen-nh.nl
 https://berichten.bergendal.nl
 https://berichten.castricum.nl
@@ -3272,6 +3278,8 @@ https://diemen.nl
 https://diensten-acc.rotterdam.nl
 https://diensten.rotterdam.nl
 https://dieuwke.defryskemarren.nl
+https://digidmeedoenin-acc.barneveld.nl
+https://digidmeedoenin.barneveld.nl
 https://digiform-fa.amsterdam.nl
 https://digiform.acc.amsterdam.nl
 https://digiforms.heerlen.nl
@@ -5134,6 +5142,7 @@ https://img.doemee.papendrecht.nl
 https://img.doemee.raalte.nl
 https://img.doemee.zwolle.nl
 https://img.openstad.apeldoorn.nl
+https://img.openstad.barneveld.nl
 https://img.openstad.deventer.nl
 https://img.openstad.enschede.nl
 https://img.openstad.gemeentewestland.nl
@@ -5978,6 +5987,7 @@ https://meedoen.rijssen-holten.nl
 https://meedoen.schagen.nl
 https://meedoen.venray.nl
 https://meedoen.waalwijk.nl
+https://meedoenin.barneveld.nl
 https://meedoenregeling.dongen.nl
 https://meerssen.nl
 https://meierijstad.nl
@@ -7056,6 +7066,7 @@ https://openpub.wageningen.nl
 https://openpub.zaanstad.nl
 https://openpubkb.stedebroec.nl
 https://openstad.apeldoorn.nl
+https://openstad.barneveld.nl
 https://openstad.deventer.nl
 https://openstad.enschede.nl
 https://openstad.gemeentewestland.nl
@@ -7730,12 +7741,14 @@ https://qehghdpiiff7to63tunchsd8i3gv3m1p.westvoorne.nl
 https://qfact.hofvantwente.nl
 https://qpvthtaenmd8p6540vr430kpp0b9q5e8.westvoorne.nl
 https://qq01fnejmo8mj0aa09bpkko1j3gtf9a9.westvoorne.nl
+https://qr-acc.belastingloket.barneveld.nl
 https://qr-acc.capelleaandenijssel.nl
 https://qr-acc.gooisemeren.nl
 https://qr-accept.hardenberg.nl
 https://qr-test.meierijstad.nl
 https://qr-test.zaanstad.nl
 https://qr.amersfoort.nl
+https://qr.barneveld.nl
 https://qr.belastingen.accp.s-hertogenbosch.nl
 https://qr.belastingen.s-hertogenbosch.nl
 https://qr.capelleaandenijssel.nl

@@ -244,6 +244,8 @@ aanvragen.alkmaar.nl
 aanvragen.zoetermeer.nl
 aanvragenbijstand-preprod.zoetermeer.nl
 aanvragenbijstand.zoetermeer.nl
+aanvragenmeedoenin-acc.barneveld.nl
+aanvragenmeedoenin.barneveld.nl
 aanvragenpreprod.hillegom.nl
 aanvragenpreprod.lisse.nl
 aanvragenpreprod.teylingen.nl
@@ -1290,6 +1292,7 @@ admin.heitje.heerlen.nl
 admin.open.ede.nl
 admin.openstad.amsterdam.nl
 admin.openstad.apeldoorn.nl
+admin.openstad.barneveld.nl
 admin.openstad.deventer.nl
 admin.openstad.enschede.nl
 admin.openstad.gemeentewestland.nl
@@ -1909,6 +1912,7 @@ api.meldingen.zundert.nl
 api.openstad.alphenaandenrijn.nl
 api.openstad.amsterdam.nl
 api.openstad.apeldoorn.nl
+api.openstad.barneveld.nl
 api.openstad.deventer.nl
 api.openstad.enschede.nl
 api.openstad.gemeentewestland.nl
@@ -2127,6 +2131,7 @@ auth.meppel.nl
 auth.nijkerk.eu
 auth.openstad.amsterdam.nl
 auth.openstad.apeldoorn.nl
+auth.openstad.barneveld.nl
 auth.openstad.deventer.nl
 auth.openstad.enschede.nl
 auth.openstad.gemeentewestland.nl
@@ -2975,6 +2980,7 @@ berichten.aalten.nl
 berichten.alphen-chaam.nl
 berichten.assen.nl
 berichten.baarle-nassau.nl
+berichten.barneveld.nl
 berichten.bergen-nh.nl
 berichten.bergendal.nl
 berichten.castricum.nl
@@ -4483,6 +4489,8 @@ digid.arnhem.nl
 digid.harlingen.nl
 digid.ooststellingwerf.nl
 digidiv.amsterdam.nl
+digidmeedoenin-acc.barneveld.nl
+digidmeedoenin.barneveld.nl
 digiform-fa.amsterdam.nl
 digiform.acc.amsterdam.nl
 digiform.amsterdam.nl
@@ -7962,6 +7970,7 @@ img.doemee.papendrecht.nl
 img.doemee.raalte.nl
 img.doemee.zwolle.nl
 img.openstad.apeldoorn.nl
+img.openstad.barneveld.nl
 img.openstad.deventer.nl
 img.openstad.enschede.nl
 img.openstad.gemeentewestland.nl
@@ -9605,6 +9614,7 @@ meedoen.rijssen-holten.nl
 meedoen.schagen.nl
 meedoen.venray.nl
 meedoen.waalwijk.nl
+meedoenin.barneveld.nl
 meedoenregeling.dongen.nl
 meerssen.nl
 meet.acc.amsterdam.nl
@@ -11193,6 +11203,7 @@ openpub.zaanstad.nl
 openpubkb.stedebroec.nl
 openstad.alphenaandenrijn.nl
 openstad.apeldoorn.nl
+openstad.barneveld.nl
 openstad.deventer.nl
 openstad.emmen.nl
 openstad.enschede.nl
@@ -12484,6 +12495,7 @@ qmatic.tholen.nl
 qmatic.valkenburg.nl
 qpvthtaenmd8p6540vr430kpp0b9q5e8.westvoorne.nl
 qq01fnejmo8mj0aa09bpkko1j3gtf9a9.westvoorne.nl
+qr-acc.belastingloket.barneveld.nl
 qr-acc.capelleaandenijssel.nl
 qr-acc.gooisemeren.nl
 qr-accept.hardenberg.nl
@@ -12491,6 +12503,7 @@ qr-test.meierijstad.nl
 qr-test.zaanstad.nl
 qr.amersfoort.nl
 qr.arnhem.nl
+qr.barneveld.nl
 qr.belastingen.accp.s-hertogenbosch.nl
 qr.belastingen.s-hertogenbosch.nl
 qr.capelleaandenijssel.nl
@@ -13040,7 +13053,6 @@ secure.alphen-chaam.nl
 secure.ameland.nl
 secure.baarle-nassau.nl
 secure.barendrecht.nl
-secure.barneveld.nl
 secure.beverwijk.nl
 secure.bloemendaal.nl
 secure.boekel.nl
