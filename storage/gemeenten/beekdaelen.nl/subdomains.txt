@@ -1,5 +1,3 @@
-adfs.beekdaelen.nl
-afspraken.beekdaelen.nl
 alarm.beekdaelen.nl
 baglevering.beekdaelen.nl
 beekdaelen.nl
@@ -21,7 +19,7 @@ publicroam.beekdaelen.nl
 samen.beekdaelen.nl
 simcms-preproductie.beekdaelen.nl
 simcms.beekdaelen.nl
-simcms2.beekdaelen.nl
 simsite.beekdaelen.nl
 test.mijnzorg.beekdaelen.nl
+werkenbij.beekdaelen.nl
 www.beekdaelen.nl

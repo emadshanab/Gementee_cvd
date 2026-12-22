@@ -1228,7 +1228,6 @@ addin.schrijfkader.extranet.tilburg.nl
 adeptiaconnect.acc.denhaag.nl
 adeptiaconnect.denhaag.nl
 adeptiaconnect.ot.denhaag.nl
-adfs.beekdaelen.nl
 adfs.bergen-nh.nl
 adfs.bernheze.org
 adfs.beverwijk.nl
@@ -1425,7 +1424,6 @@ afspraken.apeldoorn.nl
 afspraken.assen.nl
 afspraken.asten.nl
 afspraken.baarle-nassau.nl
-afspraken.beekdaelen.nl
 afspraken.bergeijk.nl
 afspraken.bergenopzoom.nl
 afspraken.bernheze.org
@@ -13432,7 +13430,6 @@ simcms.woensdrecht.nl
 simcms.zoetermeer.nl
 simcms.zuidplas.nl
 simcms.zwartewaterland.nl
-simcms2.beekdaelen.nl
 simcms5.winterswijk.nl
 simcmsintra.bergeijk.nl
 simform-preproductie.achtkarspelen.nl
@@ -15770,6 +15767,7 @@ werkenbij-ict.haarlem.nl
 werkenbij.alkmaar.nl
 werkenbij.ameland.nl
 werkenbij.barneveld.nl
+werkenbij.beekdaelen.nl
 werkenbij.bergenopzoom.nl
 werkenbij.buren.nl
 werkenbij.dantumadiel.frl
