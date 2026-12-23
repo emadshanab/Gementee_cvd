@@ -6342,6 +6342,7 @@ formulieren-intern.hoorn.nl
 formulieren-preproductie.vlaardingen.nl
 formulieren-test.aalten.nl
 formulieren-test.almelo.nl
+formulieren-test.beesel.nl
 formulieren-test.bronckhorst.nl
 formulieren-test.culemborg.nl
 formulieren-test.duiven.nl
@@ -7869,6 +7870,7 @@ idinloggenpre.oosterhout.nl
 idocumenten.urk.nl
 idp-test.krimpenerwaard.nl
 idp-test.overbetuwe.nl
+idp.beesel.nl
 idp.ggd.amsterdam.nl
 idp.hollandskroon.nl
 idp.krimpenerwaard.nl
@@ -11913,6 +11915,7 @@ postex.heusden.nl
 postionering.denhaag.nl
 potjeswijzer.westerkwartier.nl
 powerautomatecorsa.eersel.nl
+powerbi.beesel.nl
 powerbrowser-esb.gorinchem.nl
 powerbrowsertest-esb.gorinchem.nl
 powerbrowsertest.gorinchem.nl

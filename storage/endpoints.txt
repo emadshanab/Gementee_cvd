@@ -738,7 +738,6 @@ http://www.remote.westvoorne.nl
 http://www.samen.drechterland.nl
 http://www.samen.enkhuizen.nl
 http://www.samen.harlingen.nl
-http://www.samenmet.beesel.nl
 http://www.scheveningen.denhaag.nl
 http://www.schoolwijzer.amsterdam.nl
 http://www.sip.hellevoetsluis.nl
@@ -4332,6 +4331,7 @@ https://formulieren-intern.hoorn.nl
 https://formulieren-preproductie.vlaardingen.nl
 https://formulieren-test.aalten.nl
 https://formulieren-test.almelo.nl
+https://formulieren-test.beesel.nl
 https://formulieren-test.bronckhorst.nl
 https://formulieren-test.culemborg.nl
 https://formulieren-test.duiven.nl
@@ -4663,7 +4663,6 @@ https://gisibgeoserver.hardinxveld-giessendam.nl
 https://gisibgeoserver.papendrecht.nl
 https://gisibgeoserver.sliedrecht.nl
 https://gisibgeoserver.zwijndrecht.nl
-https://gisibonline.beesel.nl
 https://gisibonline.denhelder.nl
 https://gisibtest.peelenmaas.nl
 https://gisportal.vught.nl
@@ -7948,7 +7947,6 @@ https://samenatwork.stichtsevecht.nl
 https://samenduurzaam.geldrop-mierlo.nl
 https://samenindebuurt.heerlen.nl
 https://samenleving.dronten.nl
-https://samenmet.beesel.nl
 https://samenspel.goes.nl
 https://samenvattingbegroting2017.deventer.nl
 https://samenveiligwerken.alphenaandenrijn.nl
