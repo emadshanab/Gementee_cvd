@@ -1,8 +1,8 @@
-http://bergeijk.nl
-http://simcms.bergeijk.nl
+https://bergeijk.nl
+https://felix.bergeijk.nl
 https://iburgerzaken.bergeijk.nl
-https://ibzpink.bergeijk.nl
 https://jccapi.bergeijk.nl
 https://preproductie.bergeijk.nl
+https://simcms.bergeijk.nl
 https://simsite.bergeijk.nl
 https://www.bergeijk.nl

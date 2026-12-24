@@ -289,7 +289,6 @@ http://begroten.amsterdam.nl
 http://belastingbalie.veenendaal.nl
 http://belastingen.almere.nl
 http://benk.acc.data.amsterdam.nl
-http://bergeijk.nl
 http://beverwijk.nl
 http://bezoekersparkeren-acc.sittard-geleen.nl
 http://bijveen-acc.veenendaal.nl
@@ -584,7 +583,6 @@ http://simcms-preproductie.vlissingen.nl
 http://simcms-samenduurzaam.geldrop-mierlo.nl
 http://simcms-werkenbij.nijkerk.eu
 http://simcms-woo.westerkwartier.nl
-http://simcms.bergeijk.nl
 http://simcms.bergenopzoom.nl
 http://simcms.bronckhorst.nl
 http://simcms.bunschoten.nl
@@ -2489,6 +2487,7 @@ https://bereikbaarhoofddorpzuid.haarlemmermeer.nl
 https://bereikbaarnieuwvennep.haarlemmermeer.nl
 https://bereikbarestad.acc.denhaag.nl
 https://bereikbarestad.denhaag.nl
+https://bergeijk.nl
 https://bergen-nh.nl
 https://bergen.nl
 https://bergendal.nl
@@ -4117,6 +4116,7 @@ https://fe35392v4s1gan0cv76j5lduhoo98g9p.westvoorne.nl
 https://feedback.delft.nl
 https://felix.baarn.nl
 https://felix.beekdaelen.nl
+https://felix.bergeijk.nl
 https://felix.bergen.nl
 https://felix.beuningen.nl
 https://felix.bronckhorst.nl
@@ -5048,7 +5048,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.bergeijk.nl
 https://ibzpink.bergen.nl
 https://ibzpink.bergendal.nl
 https://ibzpink.bergenopzoom.nl
@@ -8103,6 +8102,7 @@ https://simcms.achtkarspelen.nl
 https://simcms.ameland.nl
 https://simcms.baarn.nl
 https://simcms.beekdaelen.nl
+https://simcms.bergeijk.nl
 https://simcms.bergen.nl
 https://simcms.beuningen.nl
 https://simcms.beverwijk.nl
