@@ -13161,6 +13161,7 @@ sera.zwemmen.venlo.nl
 server-appl13.haaksbergen.nl
 server02.oude-ijsselstreek.nl
 serverruimte.dinkelland.nl
+servers1.bergen-nh.nl
 service.roerdalen.nl
 service.s-hertogenbosch.nl
 service.vlaardingen.nl
@@ -14534,6 +14535,7 @@ test.beesel.nl
 test.belastingloket.medemblik.nl
 test.belastingportaal.nissewaard.nl
 test.belastingportaal.opmeer.nl
+test.bergen-nh.nl
 test.bernheze.org
 test.beverwijk.nl
 test.borne.nl
@@ -16813,6 +16815,7 @@ www.key2gbavtest.voerendaal.nl
 www.keycloackacpt.haarlem.nl
 www.keycloakacpt.haarlem.nl
 www.kindpakket.groningen.nl
+www.klimaatplein.bergen-nh.nl
 www.kmdn.gemeentehulst.nl
 www.kodision-prod.sudwestfryslan.nl
 www.kodision-test.sudwestfryslan.nl

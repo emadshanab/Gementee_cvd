@@ -15,4 +15,6 @@ https://preprod-mijnsociaalplein.bergen-nh.nl
 https://pv.bergen-nh.nl
 https://support.bergen-nh.nl
 https://tabsign.bergen-nh.nl
+https://test.bergen-nh.nl
 https://www.bergen-nh.nl
+https://www.klimaatplein.bergen-nh.nl

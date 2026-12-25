@@ -26,11 +26,13 @@ preprod-mijnsociaalplein.bergen-nh.nl
 pv.bergen-nh.nl
 rdwproxy.bergen-nh.nl
 ro-online.bergen-nh.nl
+servers1.bergen-nh.nl
 snelbalie.bergen-nh.nl
 snelbaliepp.bergen-nh.nl
 support.bergen-nh.nl
 tabsign-koppelvlak.bergen-nh.nl
 tabsign.bergen-nh.nl
+test.bergen-nh.nl
 thuiswerken.bergen-nh.nl
 uca.bergen-nh.nl
 vpn.bergen-nh.nl
@@ -38,3 +40,4 @@ webmail.bergen-nh.nl
 webserver.bergen-nh.nl
 wij.bergen-nh.nl
 www.bergen-nh.nl
+www.klimaatplein.bergen-nh.nl

@@ -8668,6 +8668,7 @@ https://test.api.tod.leiden.nl
 https://test.belastingloket.medemblik.nl
 https://test.belastingportaal.nissewaard.nl
 https://test.belastingportaal.opmeer.nl
+https://test.bergen-nh.nl
 https://test.beverwijk.nl
 https://test.brunssum.nl
 https://test.chat.amsterdam.nl
@@ -9738,6 +9739,7 @@ https://www.kapelle.nl
 https://www.katwijk.nl
 https://www.kennisbank.groningen.nl
 https://www.kerkrade.nl
+https://www.klimaatplein.bergen-nh.nl
 https://www.koggenland.nl
 https://www.komverder.krimpenaandenijssel.nl
 https://www.kos.nijmegen.nl
