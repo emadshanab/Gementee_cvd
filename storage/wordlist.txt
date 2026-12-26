@@ -2796,6 +2796,7 @@ servers1
 tabsign-koppelvlak
 tabsign
 www.klimaatplein
+bgnvsv060
 binnenshuis
 cms-binnenshuis
 e-loketstaging

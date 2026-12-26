@@ -8,7 +8,6 @@ https://e-loket.bergen.nl
 https://e-loketstaging.bergen.nl
 https://felix.bergen.nl
 https://iburgerzaken.bergen.nl
-https://ibzpink.bergen.nl
 https://simcms.bergen.nl
 https://simsite.bergen.nl
 https://testcms-binnenshuis.bergen.nl

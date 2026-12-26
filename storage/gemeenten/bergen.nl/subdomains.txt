@@ -1,6 +1,7 @@
 aovpn.bergen.nl
 autodiscover.bergen.nl
 bergen.nl
+bgnvsv060.bergen.nl
 binnenshuis.bergen.nl
 cms-binnenshuis.bergen.nl
 e-loket.bergen.nl
