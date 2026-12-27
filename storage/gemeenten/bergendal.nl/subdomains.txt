@@ -7,6 +7,7 @@ data.bergendal.nl
 data.gemnet.bergendal.nl
 eloket.bergendal.nl
 felix.bergendal.nl
+fmreturn.bergendal.nl
 iburgerzaken.bergendal.nl
 ibzpink.bergendal.nl
 intranet-acc.bergendal.nl

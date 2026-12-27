@@ -378,7 +378,6 @@ http://ext.az-acc.mijn.amsterdam.nl
 http://extralessenschoolzwemmen.amsterdam.nl
 http://fbtools.amsterdam.nl
 http://felix.aalten.nl
-http://felix.bergendal.nl
 http://felix.bladel.nl
 http://felix.blaricum.nl
 http://felix.dalfsen.nl
@@ -430,6 +429,7 @@ http://inloggen.mookenmiddelaar.nl
 http://inn.devportal.api.amsterdam.nl
 http://intern.formulieren.amsterdam.nl
 http://internoss-test.oss.nl
+http://intranet-acc.bergendal.nl
 http://intranet-test.nissewaard.nl
 http://intranet.edam-volendam.nl
 http://intranet.leudal.nl
@@ -4118,6 +4118,7 @@ https://felix.baarn.nl
 https://felix.beekdaelen.nl
 https://felix.bergeijk.nl
 https://felix.bergen.nl
+https://felix.bergendal.nl
 https://felix.beuningen.nl
 https://felix.bronckhorst.nl
 https://felix.bunschoten.nl
@@ -4249,6 +4250,7 @@ https://fme.hethogeland.nl
 https://fme.hoorn.nl
 https://fmreturn.aaenhunze.nl
 https://fmreturn.beekdaelen.nl
+https://fmreturn.bergendal.nl
 https://fmreturn.beverwijk.nl
 https://fmreturn.bodegraven-reeuwijk.nl
 https://fmreturn.borger-odoorn.nl
@@ -5048,7 +5050,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.bergendal.nl
 https://ibzpink.bergenopzoom.nl
 https://ibzpink.bernheze.org
 https://ibzpink.beuningen.nl
@@ -5222,7 +5223,6 @@ https://internoss.oss.nl
 https://internwifi.hellevoetsluis.nl
 https://intra.deventer.nl
 https://intra.gooisemeren.nl
-https://intranet-acc.bergendal.nl
 https://intranet-acc.borne.nl
 https://intranet-acc.delft.nl
 https://intranet-acc.hoorn.nl
@@ -8103,6 +8103,7 @@ https://simcms.baarn.nl
 https://simcms.beekdaelen.nl
 https://simcms.bergeijk.nl
 https://simcms.bergen.nl
+https://simcms.bergendal.nl
 https://simcms.beuningen.nl
 https://simcms.beverwijk.nl
 https://simcms.bladel.nl
@@ -9525,6 +9526,7 @@ https://www.bereikbarestad.denhaag.nl
 https://www.bergeijk.nl
 https://www.bergen-nh.nl
 https://www.bergen.nl
+https://www.bergendal.nl
 https://www.bergenopzoom.nl
 https://www.bernheze.org
 https://www.beuningen.nl
