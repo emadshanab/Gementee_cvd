@@ -289,6 +289,7 @@ http://begroten.amsterdam.nl
 http://belastingbalie.veenendaal.nl
 http://belastingen.almere.nl
 http://benk.acc.data.amsterdam.nl
+http://bergenopzoom.nl
 http://beverwijk.nl
 http://bezoekersparkeren-acc.sittard-geleen.nl
 http://bijveen-acc.veenendaal.nl
@@ -581,9 +582,9 @@ http://simcms-open.meerssen.nl
 http://simcms-open.staphorst.nl
 http://simcms-preproductie.vlissingen.nl
 http://simcms-samenduurzaam.geldrop-mierlo.nl
+http://simcms-werkenbij.bergenopzoom.nl
 http://simcms-werkenbij.nijkerk.eu
 http://simcms-woo.westerkwartier.nl
-http://simcms.bergenopzoom.nl
 http://simcms.bronckhorst.nl
 http://simcms.bunschoten.nl
 http://simcms.halderberge.nl
@@ -2491,7 +2492,6 @@ https://bergeijk.nl
 https://bergen-nh.nl
 https://bergen.nl
 https://bergendal.nl
-https://bergenopzoom.nl
 https://berichten.aalten.nl
 https://berichten.alphen-chaam.nl
 https://berichten.assen.nl
@@ -5050,7 +5050,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.bergenopzoom.nl
 https://ibzpink.bernheze.org
 https://ibzpink.beuningen.nl
 https://ibzpink.bladel.nl
@@ -5080,6 +5079,7 @@ https://idee.roosendaal.nl
 https://ideevoordakrand.haarlemmermeer.nl
 https://identity-preprod.sittard-geleen.nl
 https://identity-test.huizen.nl
+https://identity.bergenopzoom.nl
 https://identity.huizen.nl
 https://identity.sudwestfryslan.nl
 https://idiensten-contract.rotterdam.nl
@@ -8092,7 +8092,6 @@ https://simcms-preproductie.venlo.nl
 https://simcms-preproductie.winterswijk.nl
 https://simcms-raad.zoetermeer.nl
 https://simcms-samenindebuurt.heerlen.nl
-https://simcms-werkenbij.bergenopzoom.nl
 https://simcms-werkenbij.t-diel.nl
 https://simcms-wonen.westerkwartier.nl
 https://simcms-woo.doesburg.nl
@@ -8104,6 +8103,7 @@ https://simcms.beekdaelen.nl
 https://simcms.bergeijk.nl
 https://simcms.bergen.nl
 https://simcms.bergendal.nl
+https://simcms.bergenopzoom.nl
 https://simcms.beuningen.nl
 https://simcms.beverwijk.nl
 https://simcms.bladel.nl
@@ -9207,6 +9207,7 @@ https://werkenbij.alkmaar.nl
 https://werkenbij.ameland.nl
 https://werkenbij.barneveld.nl
 https://werkenbij.beekdaelen.nl
+https://werkenbij.bergenopzoom.nl
 https://werkenbij.buren.nl
 https://werkenbij.dantumadiel.frl
 https://werkenbij.defryskemarren.nl

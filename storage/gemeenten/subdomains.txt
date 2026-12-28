@@ -8415,7 +8415,6 @@ iverblijf.heuvelrug.nl
 ivor.veenendaal.nl
 ivv.amsterdam.nl
 izaaksuite.alkmaar.nl
-izaaksuite.bergenopzoom.nl
 izaaksuite.bronckhorst.nl
 izaaksuite.drimmelen.nl
 izaaksuite.oirschot.nl
@@ -14942,7 +14941,6 @@ tubwdds.landgraaf.nl
 tubweau.heerlen.nl
 tuinen.groningen.nl
 tungsten.deventer.nl
-tungstencapture.bergenopzoom.nl
 tunnel.terneuzen.nl
 tussenrapportage.gemeente-steenbergen.nl
 tv.gemeentebest.nl

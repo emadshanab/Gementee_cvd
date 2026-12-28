@@ -14,7 +14,6 @@ ibzpink.bergenopzoom.nl
 identity.bergenopzoom.nl
 identityota.bergenopzoom.nl
 isd.bergenopzoom.nl
-izaaksuite.bergenopzoom.nl
 jcc.bergenopzoom.nl
 jcctest.bergenopzoom.nl
 leefcor.bergenopzoom.nl
@@ -30,7 +29,6 @@ simcms-werkenbij.bergenopzoom.nl
 simcms.bergenopzoom.nl
 snelbalie.bergenopzoom.nl
 snelbaliepp.bergenopzoom.nl
-tungstencapture.bergenopzoom.nl
 werkenbij.bergenopzoom.nl
 wifi.bergenopzoom.nl
 www.bergenopzoom.nl

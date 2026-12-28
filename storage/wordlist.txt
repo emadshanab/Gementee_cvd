@@ -169,7 +169,6 @@ inloggen
 contentbeheer
 zaaksysteem
 begroting
-izaaksuite
 veiligdelen
 snelbaliepp
 email
@@ -182,6 +181,7 @@ cryptshare
 test-cmsintranet
 socialekaart
 gisib
+izaaksuite
 bis
 api.openstad
 vdi
@@ -2814,7 +2814,6 @@ jcctest
 leefcor
 leefcort
 mijntest
-tungstencapture
 xencor
 xencort
 gymzaalhuren
