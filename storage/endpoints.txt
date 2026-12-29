@@ -669,7 +669,6 @@ http://toegang.eindhoven.nl
 http://transform.deventer.nl
 http://ttgbav-test.gemeente-steenbergen.nl
 http://twenterand.nl
-http://vergunningintaker.bernheze.org
 http://vergunningintaker.overbetuwe.nl
 http://verkiezingen.acc.topdesk.denhaag.nl
 http://verkiezingen.deventer.nl
@@ -1192,6 +1191,7 @@ https://acc-office-addin.venray.nl
 https://acc-office-addin.vught.nl
 https://acc-office-addin.westbetuwe.nl
 https://acc-office-addin.zwolle.nl
+https://acc-open.bernheze.org
 https://acc-open.valkenburg.nl
 https://acc-openbeheer.assen.nl
 https://acc-openbeheer.rotterdam.nl
@@ -2527,6 +2527,8 @@ https://bermod-fa.amsterdam.nl
 https://bermod.amsterdam.nl
 https://bermod2-acc.amsterdam.nl
 https://bermod2.amsterdam.nl
+https://bernheze-checker-preprod.bernheze.org
+https://bernheze-checker.bernheze.org
 https://bernheze.org
 https://besluitenapv.accp.nijmegen.nl
 https://besluitenapv.nijmegen.nl
@@ -4720,6 +4722,7 @@ https://grafana.dataplatform.s-hertogenbosch.nl
 https://grave.landvancuijk.nl
 https://grj3q22otvv5j676gtviufo9nonspd59.westvoorne.nl
 https://groenekaart.leiden.nl
+https://groener.bernheze.org
 https://groenervijfhuizen.haarlemmermeer.nl
 https://groeningen.landvancuijk.nl
 https://grofvuil.westvoorne.nl
@@ -5050,7 +5053,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.bernheze.org
 https://ibzpink.beuningen.nl
 https://ibzpink.bladel.nl
 https://icecream-backend.acc.amsterdam.nl
@@ -6889,6 +6891,7 @@ https://open.assen.nl
 https://open.baarn.nl
 https://open.barneveld.nl
 https://open.bergen-nh.nl
+https://open.bernheze.org
 https://open.beverwijk.nl
 https://open.boxtel.nl
 https://open.breda.nl
@@ -8969,6 +8972,7 @@ https://vergunningintaker-preprod.papendrecht.nl
 https://vergunningintaker-preprod.sliedrecht.nl
 https://vergunningintaker-preprod.zwijndrecht.nl
 https://vergunningintaker.aalten.nl
+https://vergunningintaker.bernheze.org
 https://vergunningintaker.echt-susteren.nl
 https://vergunningintaker.eemsdelta.nl
 https://vergunningintaker.gemeentemaasgouw.nl

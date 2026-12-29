@@ -1,8 +1,11 @@
+acc-open.bernheze.org
 acc.bernheze.org
 adfs.bernheze.org
 afspraken.bernheze.org
 api.meldingen-acc.bernheze.org
 api.meldingen.bernheze.org
+bernheze-checker-preprod.bernheze.org
+bernheze-checker.bernheze.org
 bernheze.org
 broker.bernheze.org
 cms.bernheze.org
@@ -11,6 +14,7 @@ digikoppeling.test.bernheze.org
 digikoppelingtest.bernheze.org
 email.bernheze.org
 ems.bernheze.org
+groener.bernheze.org
 gymzaalhuren.bernheze.org
 iburgerzaken.bernheze.org
 ibzpink.bernheze.org
@@ -24,6 +28,7 @@ meldingen-acc.bernheze.org
 meldingen.bernheze.org
 myexports.bernheze.org
 obsurv.bernheze.org
+open.bernheze.org
 preprod.vergunningintaker.bernheze.org
 preprodbroker.bernheze.org
 quarantine.bernheze.org

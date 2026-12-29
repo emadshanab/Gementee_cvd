@@ -619,6 +619,7 @@ acc-office-addin.vught.nl
 acc-office-addin.westbetuwe.nl
 acc-office-addin.zwolle.nl
 acc-onderwijsloket.amsterdam.nl
+acc-open.bernheze.org
 acc-open.valkenburg.nl
 acc-open.zaanstad.nl
 acc-openbeheer.assen.nl
@@ -3019,6 +3020,8 @@ bermod-fa.amsterdam.nl
 bermod.amsterdam.nl
 bermod2-acc.amsterdam.nl
 bermod2.amsterdam.nl
+bernheze-checker-preprod.bernheze.org
+bernheze-checker.bernheze.org
 bernheze.org
 besluitenapv.accp.nijmegen.nl
 besluitenapv.nijmegen.nl
@@ -7097,6 +7100,7 @@ groen.harlingen.nl
 groen.sudwestfryslan.nl
 groene-daken.amsterdam.nl
 groenekaart.leiden.nl
+groener.bernheze.org
 groenervijfhuizen.haarlemmermeer.nl
 groeningen.landvancuijk.nl
 groenlinks.mookenmiddelaar.nl
@@ -11000,6 +11004,7 @@ open.assen.nl
 open.baarn.nl
 open.barneveld.nl
 open.bergen-nh.nl
+open.bernheze.org
 open.beverwijk.nl
 open.boxtel.nl
 open.breda.nl
