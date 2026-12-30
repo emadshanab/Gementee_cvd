@@ -3355,6 +3355,7 @@ brievenbus.amsterdam.nl
 brink70.deventer.nl
 brk.kampen.nl
 brk.meerssen.nl
+brklvwkpb.beuningen.nl
 brlcmg.brielle.nl
 bro.katwijk.nl
 bro.pre.katwijk.nl
@@ -10170,7 +10171,6 @@ mijnzaken.heerlen.nl
 mijnzaken.hengelo.nl
 mijnzaken.schagen.nl
 mijnzakentest.heerlen.nl
-mijnzi.beuningen.nl
 mijnzorg-acc.aalsmeer.nl
 mijnzorg-acc.alkmaar.nl
 mijnzorg-acc.amstelveen.nl
@@ -14453,7 +14453,6 @@ test-mijnkrimpenwijzer.krimpenaandenijssel.nl
 test-mijnloket.rotterdam.nl
 test-mijnoverzicht.alphenaandenrijn.nl
 test-mijns.assen.nl
-test-mijnzi.beuningen.nl
 test-nopnet.noordoostpolder.nl
 test-notificaties.assen.nl
 test-notificaties.enschede.nl
@@ -14543,6 +14542,7 @@ test.belastingportaal.nissewaard.nl
 test.belastingportaal.opmeer.nl
 test.bergen-nh.nl
 test.bernheze.org
+test.beuningen.nl
 test.beverwijk.nl
 test.borne.nl
 test.boxtel.nl
@@ -16553,7 +16553,6 @@ www.eloket.rhenen.nl
 www.emmen.nl
 www.en.cmsoo.gemert-bakel.nl
 www.en.gemert-bakel.nl
-www.energiek.beuningen.nl
 www.energieloket.utrecht.nl
 www.energieloketondernemers.utrecht.nl
 www.energiepunt.apeldoorn.nl

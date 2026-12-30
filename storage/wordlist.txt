@@ -2825,13 +2825,11 @@ myexports
 quarantine
 voip
 wooloket
+brklvwkpb
 cms-joost
 energiek
-mijnzi
 probeer-energiek
 simcms-energiek
-test-mijnzi
-www.energiek
 wwwtest
 aanmeldenparkeren-acc
 backoffice-parkeervergunningen-acc
