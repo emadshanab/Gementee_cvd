@@ -2202,7 +2202,6 @@ autodiscover.bergen.nl
 autodiscover.bergendal.nl
 autodiscover.bergenopzoom.nl
 autodiscover.beuningen.nl
-autodiscover.beverwijk.nl
 autodiscover.bloemendaal.nl
 autodiscover.bodegraven-reeuwijk.nl
 autodiscover.borger-odoorn.nl
@@ -5619,6 +5618,7 @@ eloket.arnhem.nl
 eloket.asten.nl
 eloket.beesel.nl
 eloket.bergendal.nl
+eloket.beverwijk.nl
 eloket.bloemendaal.nl
 eloket.brunssum.nl
 eloket.culemborg.nl
@@ -12685,7 +12685,6 @@ relay2.woerden.nl
 religieuserfgoed.deventer.nl
 remote.alphenaandenrijn.nl
 remote.arnhem.nl
-remote.beverwijk.nl
 remote.borne.nl
 remote.bunschoten.nl
 remote.castricum.nl
@@ -13332,6 +13331,7 @@ simcms-preproductie.venlo.nl
 simcms-preproductie.vlissingen.nl
 simcms-preproductie.winterswijk.nl
 simcms-preproductie.woensdrecht.nl
+simcms-probeer.beverwijk.nl
 simcms-raad.zoetermeer.nl
 simcms-samenduurzaam.geldrop-mierlo.nl
 simcms-samenindebuurt.heerlen.nl
@@ -13966,7 +13966,6 @@ standplaatsen.heerenveen.nl
 staphorst.nl
 stappenteller.rotterdam.nl
 start.almelo.nl
-start.beverwijk.nl
 startix.amsterdam.nl
 stationsdistrict.acc.nijmegen.nl
 stationsdistrict.nijmegen.nl
@@ -14671,6 +14670,7 @@ testeloket.arnhem.nl
 testeloket.asten.nl
 testeloket.beesel.nl
 testeloket.bergendal.nl
+testeloket.beverwijk.nl
 testeloket.culemborg.nl
 testeloket.dalfsen.nl
 testeloket.deurne.nl
@@ -15588,7 +15588,6 @@ webmail.alkmaar.nl
 webmail.amersfoort.nl
 webmail.bergen-nh.nl
 webmail.bernheze.org
-webmail.beverwijk.nl
 webmail.bloemendaal.nl
 webmail.boekel.nl
 webmail.borne.nl

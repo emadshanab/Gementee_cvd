@@ -7,8 +7,8 @@ edienstenburgerzaken
 mijn
 edienstenburgerzaken-test
 intranet
-webmail
 simsite
+webmail
 mail
 digikoppeling
 acceptatie
@@ -43,8 +43,8 @@ vpn
 meldingen-acc
 woningbouwkaart
 belastingen
-gemeenteraad
 testeloket
+gemeenteraad
 api.meldingen-acc
 enterpriseenrollment
 formulier
@@ -57,11 +57,11 @@ berichten
 dacceptatiemidoffice
 dloket
 data
-remote
 dacceptatieloket
 openpdc
 openpub
 enterpriseregistration
+remote
 dmidoffice
 cmsoo
 loket.acceptatie
@@ -823,7 +823,6 @@ ids
 join
 kennisnet
 meldingen.acc
-start
 apex
 eloketstaging
 formulier-test
@@ -1438,6 +1437,7 @@ netwerkstad
 objectenregistratie-api
 objectenregistratie
 smoelennet
+start
 test-kennisbank
 testportaal
 wooninstrumenten
@@ -2844,6 +2844,7 @@ frontoffice-parkeervergunningen-acc
 frontoffice-parkeervergunningen
 mdr
 simcms-begraafplaatsduinrust
+simcms-probeer
 test-bink
 test-cmsbink
 NLGEMBRC
