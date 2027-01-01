@@ -165,6 +165,7 @@ _autodiscover._tcp.arnhem.nl
 _autodiscover._tcp.baarn.nl
 _autodiscover._tcp.barendrecht.nl
 _autodiscover._tcp.bergeijk.nl
+_autodiscover._tcp.bladel.nl
 _autodiscover._tcp.boxtel.nl
 _autodiscover._tcp.dinkelland.nl
 _autodiscover._tcp.haarlem.nl
@@ -15071,6 +15072,7 @@ validsign-prod.koggenland.nl
 validsign.gulpen-wittem.nl
 validsign.landgraaf.nl
 validsign.montferland.info
+validsigntest.bladel.nl
 valk99.valkenburg.nl
 valkenburg.nl
 valkenswaard.nl

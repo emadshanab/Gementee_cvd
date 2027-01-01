@@ -63,10 +63,10 @@ openpub
 enterpriseregistration
 remote
 dmidoffice
+_autodiscover._tcp
 cmsoo
 loket.acceptatie
 denkmee
-_autodiscover._tcp
 osb
 acc-podiumd-logs
 omgevingsvisie
@@ -2847,6 +2847,7 @@ simcms-begraafplaatsduinrust
 simcms-probeer
 test-bink
 test-cmsbink
+validsigntest
 NLGEMBRC
 nlgembrc
 bekslaan-leidsevaartweg.doemee

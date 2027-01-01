@@ -378,7 +378,6 @@ http://ext.az-acc.mijn.amsterdam.nl
 http://extralessenschoolzwemmen.amsterdam.nl
 http://fbtools.amsterdam.nl
 http://felix.aalten.nl
-http://felix.bladel.nl
 http://felix.blaricum.nl
 http://felix.dalfsen.nl
 http://felix.deurne.nl
@@ -599,7 +598,6 @@ http://simform-preproductie.wassenaar.nl
 http://simform.achtkarspelen.nl
 http://simform.gemeentehw.nl
 http://simform.gemeentemaasgouw.nl
-http://simsite.bladel.nl
 http://simsite.edam-volendam.nl
 http://simsite.goeree-overflakkee.nl
 http://simsite.heeze-leende.nl
@@ -4122,6 +4120,7 @@ https://felix.bergen.nl
 https://felix.bergendal.nl
 https://felix.beuningen.nl
 https://felix.beverwijk.nl
+https://felix.bladel.nl
 https://felix.bronckhorst.nl
 https://felix.bunschoten.nl
 https://felix.capelleaandenijssel.nl
@@ -5052,7 +5051,6 @@ https://iburgerzaken.zutphen.nl
 https://iburgerzaken.zwartewaterland.nl
 https://iburgerzaken.zwolle.nl
 https://iburgerzakenw.westvoorne.nl
-https://ibzpink.bladel.nl
 https://icecream-backend.acc.amsterdam.nl
 https://icecream-interventie.acc.amsterdam.nl
 https://icecream-interventie.it4d.azure.amsterdam.nl
@@ -7580,6 +7578,7 @@ https://preproductie.achtkarspelen.nl
 https://preproductie.beekdaelen.nl
 https://preproductie.bergeijk.nl
 https://preproductie.beuningen.nl
+https://preproductie.bladel.nl
 https://preproductie.bronckhorst.nl
 https://preproductie.deurne.nl
 https://preproductie.eemnes.nl
@@ -8086,7 +8085,6 @@ https://simcms-open.zwartewaterland.nl
 https://simcms-pmg.venlo.nl
 https://simcms-preproductie.beekdaelen.nl
 https://simcms-preproductie.beuningen.nl
-https://simcms-preproductie.bladel.nl
 https://simcms-preproductie.kerkrade.nl
 https://simcms-preproductie.venlo.nl
 https://simcms-preproductie.winterswijk.nl
@@ -8182,6 +8180,7 @@ https://simsite.bergeijk.nl
 https://simsite.bergen.nl
 https://simsite.bergendal.nl
 https://simsite.beverwijk.nl
+https://simsite.bladel.nl
 https://simsite.bunschoten.nl
 https://simsite.cranendonck.nl
 https://simsite.deurne.nl
@@ -9533,6 +9532,7 @@ https://www.bernheze.org
 https://www.beuningen.nl
 https://www.beverwijk.nl
 https://www.bikecity.amsterdam.nl
+https://www.bladel.nl
 https://www.bloemendaal.nl
 https://www.bodegraven-reeuwijk.nl
 https://www.boekel.nl

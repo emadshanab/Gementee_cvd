@@ -1,3 +1,4 @@
+_autodiscover._tcp.bladel.nl
 afspraken.bladel.nl
 bladel.nl
 enterpriseenrollment.bladel.nl
@@ -12,5 +13,6 @@ probeer.bladel.nl
 simcms-preproductie.bladel.nl
 simcms.bladel.nl
 simsite.bladel.nl
+validsigntest.bladel.nl
 woningbouwkaart.bladel.nl
 www.bladel.nl
