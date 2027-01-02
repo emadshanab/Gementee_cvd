@@ -1,5 +1,8 @@
-http://felix.blaricum.nl
+http://blaricum.nl
 https://betalen.blaricum.nl
-https://blaricum.nl
+https://felix.blaricum.nl
 https://iburgerzaken.blaricum.nl
+https://preproductie.blaricum.nl
 https://simcms.blaricum.nl
+https://socialekaart.blaricum.nl
+https://www.blaricum.nl

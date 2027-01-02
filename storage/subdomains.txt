@@ -13749,6 +13749,7 @@ socialebasis.kampen.nl
 socialekaart.aalsmeer.nl
 socialekaart.almelo.nl
 socialekaart.amstelveen.nl
+socialekaart.blaricum.nl
 socialekaart.echt-susteren.nl
 socialekaart.ede.nl
 socialekaart.eemnes.nl
@@ -14544,6 +14545,7 @@ test.bergen-nh.nl
 test.bernheze.org
 test.beuningen.nl
 test.beverwijk.nl
+test.blaricum.nl
 test.borne.nl
 test.boxtel.nl
 test.brunssum.nl

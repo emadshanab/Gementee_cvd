@@ -169,6 +169,7 @@ inloggen
 contentbeheer
 zaaksysteem
 begroting
+socialekaart
 veiligdelen
 snelbaliepp
 email
@@ -179,7 +180,6 @@ squit2go
 mta-sts
 cryptshare
 test-cmsintranet
-socialekaart
 gisib
 izaaksuite
 bis

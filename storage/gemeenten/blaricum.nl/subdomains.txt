@@ -9,5 +9,7 @@ ibzpink.blaricum.nl
 nlgembrc.blaricum.nl
 preproductie.blaricum.nl
 simcms.blaricum.nl
+socialekaart.blaricum.nl
+test.blaricum.nl
 waarmerk.blaricum.nl
 www.blaricum.nl
